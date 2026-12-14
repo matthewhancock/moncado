@@ -19,7 +19,7 @@ const src=(item,thumb=false)=>'media/'+item.path+(thumb?'.small':'')+'.webp';
 const pad=n=>String(n).padStart(2,'0');
 const dialog=$('overlay'), pane=$('body'),strip=$('strip');
 const ids=Object.keys(rooms);
-const featured=ids.flatMap(id=>[...rooms[id].views,...rooms[id].model]).filter((v,i,arr)=>arr.findIndex(a=>a.path===v.path)===i);
+const featured=ids.flatMap(id=>rooms[id].model);
 const plans=ids.flatMap(id=>rooms[id].plans);
 const allStudies=studies.flatMap(s=>s.views);
 const drawings=plans.concat(studies.flatMap(s=>s.plans||[]));
@@ -57,6 +57,7 @@ function setView(i,animate=true){
   const n=room.views.length;
   index=(i+n)%n;
   const v=room.views[index], image=$('photo');
+  $('hero').dataset.room=key;
   image.style.objectPosition='50% '+v.y+'%';
   image.alt=v.title+' · '+room.name;
   image.src=src(v);
@@ -102,7 +103,7 @@ function remember(){
 }
 function gallery(id='all'){
   filter=id;
-  collection=id==='all'?featured:featured.filter(v=>[...rooms[id].views,...rooms[id].model].includes(v));
+  collection=id==='all'?featured:rooms[id].model;
   const filters=[['all','All rooms'],...ids.map(k=>[k,rooms[k].name])];
   show('gallery','Gallery',`<div class="pad"><div class="filters">${filters.map(([k,n])=>`<button data-filter="${k}" aria-pressed="${k===id}">${n}</button>`).join('')}</div><div class="grid">${tiles(collection)}</div></div>`,btn('archive','Design studies','layers'));
 }

@@ -1,4 +1,4 @@
-// The first group in each room forms the main photo strip.
+// Use only views exported from the dimensioned models in the carousel and gallery.
 // Each entry has a relative asset path, a caption, and an optional vertical focal point.
 const items = (folder, text) => text.trim().split('\n').map(row => {
   const [file, title, y] = row.trim().split('|');
@@ -13,14 +13,14 @@ const rooms = {
     detail:'The raised laundry pair has pull-out basket shelves. A full-height cabinet separates the folding counter from the dog wash. The 22″ opening covers half the basin width, leaving the other half high to catch spray.',
     specs:[['Induction','36″'],['Island','48″ × 72″'],['Ceiling','9′']],
     views:items('kitchen',`
-      north-photoreal|Kitchen|37
-      west-photoreal|Tea station|45
-      east-photoreal|Window wall|44
-      south-photoreal|Pantry|45
-      dining-photoreal|Dining room
-      laundry-photoreal|Laundry
-      galley-photoreal|Galley
-      landing-photoreal|Landing`),
+      01-kitchen|Kitchen
+      02-tea-and-ovens|Tea station
+      05-window-wall|Window wall
+      07-pantry|Pantry
+      11-dining|Dining room
+      09-laundry|Laundry
+      15-galley|Galley
+      14-landing|Landing`),
     model:items('kitchen',`
       01-kitchen|Kitchen entrance
       02-tea-and-ovens|Tea cabinet and ovens
@@ -50,15 +50,15 @@ const rooms = {
     text:'A purpleheart frame holds the cane screen between the bed and the dressing room. On the closet side, a rose stone makeup counter faces the corner wardrobe. Two desks flank the dresser on the south wall.',
     detail:'The 5′6″ extension study leaves a 40″ dressing aisle and about 42″ through the galley with the cabinets shut. The bathroom shown at the end of this tour predates the wet room. See the wet room for the current layout.',
     specs:[['Rear extension','5′6″'],['Dressing aisle','40″'],['Galley','≈ 42″']],
-    views:items('bedroom',`
-      red-ceiling|Bedroom|47
-      wardrobe-red|Wardrobe
-      vanity-red|Makeup station
-      desks-red|Desk wall`).concat(items('suite',`
+    views:items('suite',`
       02-cane-and-walnut|Cane screen
+      01-bedroom|Bedroom
+      03-corner-wardrobe|Wardrobe
+      04-desk-wall|Desk wall
       05-closet-aisle|Closet aisle
+      06-makeup-station|Makeup station
       07-dressing-room|Dressing room
-      08-from-the-bath|Return view`)),
+      08-from-the-bath|Return view`),
     model:items('suite',`
       01-bedroom|Red limewash ceiling
       02-cane-and-walnut|Cane screen
@@ -70,7 +70,7 @@ const rooms = {
       08-from-the-bath|View from the bath`),
     chapters:[[0,'Landing'],[8,'Bedroom'],[18,'Wardrobe'],[27,'Desks'],[38,'Dressing aisle'],[53,'Makeup station'],[68,'Bathroom'],[75,'Looking back']],
     plans:[
-      ['Suite overhead','bedroom/measured-overhead.webp','The corner wardrobe turns 5′ into the bedroom. The earlier bath outline provides context.'],
+      ['Suite overhead','bedroom/measured-overhead.webp','The corner wardrobe turns 5′ into the bedroom. This model shows an earlier bath layout. Use the wet room plan for the current bath.'],
       ['Wardrobe & stair landing','suite/corner-and-landing.svg','The return ends 6″ before the 34″ bedroom opening. The shallow cabinets start 64″ from the bedroom wall to leave space at the stairs.']
     ]
   },
@@ -81,14 +81,14 @@ const rooms = {
     detail:'The 6″ ledge and 54″ tub share the original 60″ bay. A straight 5″ partition leaves a 39″ aisle at the vanity and 34″ in front of the toilet. The walnut cabinet meets the stone trim above the flush plate.',
     specs:[['Room','9′6″ × 10′8″'],['Arch','52″'],['Built-in tub','54″ × 32″']],
     views:items('bath',`
-      finish|Shower arch|30
-      east-finish|East window|50
-      shower|Rain showers|26
+      entry|Wet room
+      arch|Shower arch|26
+      window|East window|42
       inside|West bench
       across|Stone ledge
       tub|Soaking tub
       vanity|Double vanity
-      toilet|Cabinetry|63`),
+      east-wall|East wall`),
     model:items('bath',`
       entry|From the closet
       wall|Flush partition
@@ -113,26 +113,12 @@ const rooms = {
 
 // Keep previous iterations separate from the selected designs.
 const studies = [
-  {name:'Bedroom finishes',id:'bedroom',note:'Compare the red ceiling, ivory ceiling and accent-only schemes. The cane backing screens the makeup counter from the bed.',views:items('bedroom',`
-    red-ceiling|Red ceiling
-    ivory-ceiling|Ivory ceiling
-    accents|Maroon accents
-    wardrobe|Wardrobe
-    vanity|Vanity
-    desks|Desk wall`)},
   {name:'Rear extension options',id:'corner',note:'Each depth is measured from the original rear wall. The 5′6″ scheme adds the wardrobe return. The earlier 4′ and 6′ options show alternatives without the return.',views:items('corner',`
     four-feet|4′ · Compact
     measured-overhead|5′6″ · Corner wardrobe
     six-feet|6′ · Wider hall
-    overhead|Cutaway
-    from-the-bed|Bed to bath
-    south-wall|South wall
-    vanity|Vanity`)},
+    overhead|Cutaway`)},
   {name:'First suite layouts',id:'early',note:'The early plan tested a 48″ vanity bay and a 25″ linen tower. The later corridor study explored a longer hanging rail.',views:items('early',`
-    01-bedroom|Bedroom
-    02-vanity|Vanity
-    03-closet|Dressing room
-    04-south-wall|Desks
     05-overhead|Overhead
     06-original-depth|Original depth
     07-angled|Cutaway`).concat(items('corridor','01-corridor-plan|Corridor study')),plans:[['Original fit study','early/fit-plan.svg']]},
