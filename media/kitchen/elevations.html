@@ -1,0 +1,766 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kitchen elevations · Moncado</title>
+<style>:root{--font-size-base:16px;--muted-foreground:#766554}body{margin:18px auto;padding:0 3vw;max-width:1040px;color:#302d26;background:#f8f7f2;font:15px/1.5 Arial,sans-serif}button,select{cursor:pointer;font:inherit;color:inherit;border:1px solid #bdb5a6;background:transparent;border-radius:24px;padding:8px 14px}button[aria-pressed=true]{background:#302d26;color:#fff}input{accent-color:#834733}.viz-row,.viz-controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.form-check,.form-label{display:flex;gap:6px;align-items:center}.text-small{font-size:.87em}.plate{background:#fffdf8;border-radius:10px;padding:1.6vw} [hidden]{display:none!important} @media(max-width:670px){.text-small{font-size:10px}.viz-row,.viz-controls{gap:7px}button,select{padding:6px 10px}body{font-size:13px}.plate{overflow:auto}#kitchen-elev-v6 .measure{min-width:470px}#kitchen-elev-v6 canvas{min-width:470px}}</style><div id="kitchen-elev-v6">
+<style>
+ #kitchen-elev-v6 {display:grid;gap:calc(var(--font-size-base)*.8);min-width:0}
+ #kitchen-elev-v6 canvas {display:block;width:100%;height:auto}
+ #kitchen-elev-v6 .plate {min-width:0}
+ #kitchen-elev-v6 .measure {display:grid;text-align:center;overflow:visible;margin-bottom:calc(var(--font-size-base)*.4)}
+ #kitchen-elev-v6 .measure span {border-inline-start:1px solid var(--muted-foreground);border-bottom:1px solid var(--muted-foreground);padding-block:calc(.26 * var(--font-size-base));white-space:nowrap}
+ #kitchen-elev-v6 .measure span:last-child {border-inline-end:1px solid var(--muted-foreground)}
+ #kitchen-elev-v6 .measure span:first-child {color:var(--muted-foreground)}
+ #kitchen-elev-v6 .dims {display:flex;margin-top:calc(.5 * var(--font-size-base));justify-content:space-between;gap:calc(.5 * var(--font-size-base));flex-wrap:wrap}
+ #kitchen-elev-v6 .dims span {white-space:nowrap}
+ #kitchen-elev-v6 [hidden]{display:none}
+</style>
+<div class="viz-row" role="group" aria-label="Elevation">
+ <button class="btn" id="ke-plan" aria-pressed="false">Plan</button>
+ <button class="btn" id="ke-n" aria-pressed="true">North · cooking</button>
+ <button class="btn" id="ke-w" aria-pressed="false">West · prep</button>
+ <button class="btn" id="ke-a" aria-pressed="false">South · storage</button>
+ <button class="btn" id="ke-e" aria-pressed="false">East · sinks</button>
+</div>
+<div id="ke-position" class="viz-controls">
+ <label class="form-label">Dining arch position
+  <select id="ke-shift" class="form-select"><option value="0" selected>Original · open entry</option><option value="12">12″ toward west wall</option><option value="18">18″ toward west wall</option></select>
+ </label>
+</div>
+<div id="ke-plancontrols" class="viz-row">
+ <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-access" checked><span class="form-check-label">Cabinet opening directions</span></label>
+ <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-rack"><span class="form-check-label">Extend spice rack</span></label>
+ <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-island" checked><span class="form-check-label">48″ × 72″ island</span></label>
+</div>
+<div class="plate">
+ <div id="ke-measure" class="measure text-small tabular-nums" aria-label="North counter widths from the west wall">
+  <span>25″</span><span>28½″</span><span>36″</span><span>28½″</span>
+ </div>
+ <canvas id="ke-c" role="img" aria-label="Kitchen elevation"></canvas>
+ <div class="dims text-small tabular-nums" aria-live="polite" id="ke-dims"></div>
+</div>
+<div class="viz-row" id="ke-north">
+ <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-spice"><span class="form-check-label">Inside spice pull-out</span></label>
+ <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-light" checked><span class="form-check-label">Paired sconces</span></label>
+ <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-rib" checked><span class="form-check-label">Ribbed green tile</span></label>
+</div>
+<div id="ke-west" hidden>
+ <div class="viz-controls">
+ <label class="form-label">Tea station
+  <select id="ke-tea" class="form-select"><option value="21">21″</option><option value="24" selected>24″</option><option value="27">27″</option></select>
+ </label>
+ <label class="form-label">Baking pantry
+  <select id="ke-pantry" class="form-select"><option value="12">12″</option><option value="15">15″</option><option value="18" selected>18″</option></select>
+ </label>
+ </div>
+ <div class="viz-row">
+ <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-open" checked><span class="form-check-label">Open tea cabinet</span></label>
+ <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-bake"><span class="form-check-label">Inside pantry</span></label>
+ <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-pink" checked><span class="form-check-label">Rose drawers</span></label>
+ </div>
+</div>
+<div class="viz-row" id="ke-east" hidden>
+ <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-bins"><span class="form-check-label">Inside the pull-outs</span></label>
+</div>
+<div class="viz-controls" id="ke-south" hidden>
+ <label class="form-label">Refrigerator + freezer
+  <select id="ke-fridge" class="form-select"><option value="72">36″ + 36″</option><option value="66">36″ + 30″</option><option value="60">30″ + 30″</option></select>
+ </label>
+</div>
+<div id="ke-detail" class="text-small text-muted tabular-nums" aria-live="polite"></div>
+</div>
+<script>
+(()=>{
+ const root=document.getElementById('kitchen-elev-v6'), $=s=>root.querySelector('#ke-'+s)
+ const cv=$('c'),ctx=cv.getContext('2d'),options=['tea','pantry','light','rib','open','pink','bake','fridge','spice','rack','shift']
+ options.push('access','island','bins')
+ const gap=(197-2*36)/3,s1=gap+18,s2=197-s1
+ const shift=()=>Number($('shift').value)
+ const turn=25,run=118,center=(turn+run)/2,cookLeft=center-18,cookRight=center+18,hoodLeft=center-21,hoodRight=center+21
+ let plan=false,north=false,south=true,east=false,seed=72,H,T,W,scale
+ const r=()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296)
+ const Y=z=>H-z
+ const grad=(x,z,w,h,...colors)=>{
+   const g=ctx.createLinearGradient(x,Y(z),x+w,Y(z+h))
+   colors.forEach((a,i)=>g.addColorStop(i/(colors.length-1),a))
+   return g
+ }
+ function rect(x,z,w,h,col,rad=0){
+   if(w<=0||h<=0)return
+   ctx.fillStyle=col
+   if(rad){ctx.beginPath();ctx.roundRect(x,Y(z+h),w,h,rad);ctx.fill()}
+   else ctx.fillRect(x,Y(z+h),w,h)
+ }
+ function line(x,z,x2,z2,c,t=.12){
+   ctx.beginPath();ctx.moveTo(x,Y(z));ctx.lineTo(x2,Y(z2));ctx.strokeStyle=c;ctx.lineWidth=t;ctx.stroke()
+ }
+ function oval(x,z,w,h,c,a=0){
+   ctx.beginPath();ctx.ellipse(x,Y(z),w,h,a,0,Math.PI*2);ctx.fillStyle=c;ctx.fill()
+ }
+ function box(x,z,w,h){ctx.save();ctx.beginPath();ctx.rect(x,Y(z+h),w,h);ctx.clip()}
+ function shade(x,z,w,h,opacity=.28){
+   rect(x,z-h,w,h,grad(x,z,0,-h,'rgba(35,21,14,'+opacity+')','#25160700'))
+ }
+ function glow(x,z,rad,alpha=.35){
+   const g=ctx.createRadialGradient(x,Y(z),.1,x,Y(z),rad)
+   g.addColorStop(0,'rgba(255,223,164,'+alpha+')');g.addColorStop(1,'#ffe7b600')
+   rect(x-rad,z-rad,2*rad,2*rad,g)
+ }
+ const bronze=(x,z,w)=>grad(x,z,w,0,'#68482d','#e3bd7c','#ac7945','#684126')
+ const olive=(x,z,w,h)=>grad(x,z,w*.6,h,'#515645','#626a51','#73785e')
+ function plaster(x,z,w,h){
+   rect(x,z,w,h,grad(x,z,w*.12,h,'#929a7d','#a9ac90','#a2a68a'))
+   box(x,z,w,h)
+   for(let i=0;i<w*h*.85;i++)oval(x+r()*w,z+r()*h,r()*4+.15,.15+r()*1.15,r()<.5?'#f8ecc509':'#69684908',r()*3)
+   ctx.restore()
+ }
+ function wood(x,z,w,h,side=false){
+   rect(x,z,w,h,grad(x,z,w,0,'#69412e','#88563e','#935f43','#815039','#75472f'))
+   box(x,z,w,h)
+   const len=side?w:h,span=side?h:w
+   for(let i=0;i<span*7;i++){
+     let pos=r()*span,p=r()*7,bend=r()*.44
+     ctx.beginPath()
+     for(let j=0;j<len+1;j+=.7){
+       let a=pos+Math.sin(j*.16+p)*bend+.045*r()+Math.sin(j*.38+p)*.08
+       ctx.lineTo(x+(side?j:a),Y(z+(side?a:j)))
+     }
+     ctx.lineWidth=.03+r()*.17;ctx.strokeStyle=r()<.5?'#321a1260':'#e4ab742e';ctx.stroke()
+   }
+   ctx.restore()
+ }
+ function stone(x,z,w,h){
+   box(x,z,w,h)
+   rect(x,z,w,h,grad(x,z,w,h,'#536556','#526e5e','#789081','#495f52'))
+   for(let i=0;i<Math.min(220,7+w*h*.15);i++)oval(x+r()*w,z+r()*h,r()*12,r()*2,r()<.5?'#faf4e919':'#241c1710',.27)
+   for(let k=0;k<Math.max(8,w*.20);k++){
+     let a=z+r()*(h+18)-10,p=r()*7,dir=r()<.96?.22:-.58
+     ctx.beginPath()
+     for(let j=0;j<w+.8;j+=.36){
+       let y=a+Math.sin(j*.23+p)*.95+Math.sin(j*.62+p)*.27+(j-w*.5)*dir
+       ctx.lineTo(x+j,Y(y));a+=(r()-.5)*.45
+     }
+     ctx.lineWidth=r()*.65+.14;ctx.strokeStyle='#f2e4c933';ctx.stroke()
+     ctx.lineWidth=.065+r()*.14;ctx.strokeStyle=r()>.75?'#d8b37688':'#fff8de94';ctx.stroke()
+   }
+   ctx.restore()
+ }
+ function shelf(x,z,w){
+   shade(x,z-1.65,w,4,.25);wood(x,z-1.7,w,1.7,true)
+   line(x,z,x+w,z,'#c38c5c',.14);line(x,z-1.7,x+w,z-1.7,'#3f2418',.16)
+ }
+ function knob(x,z){
+   oval(x+.28,z-.4,.67,.65,'#321e1540')
+   oval(x,z,.63,.63,bronze(x-.63,z,1.26))
+ }
+ function bevel(x,z,w,h){
+   ctx.lineWidth=.36;ctx.strokeStyle='#37231366'
+   ctx.strokeRect(x+.68,Y(z+h-.68),w-1.36,h-1.36)
+   line(x+.82,z+.78,x+w-.78,z+.78,'#ffecd96b',.2)
+   line(x+w-.8,z+.8,x+w-.8,z+h-.8,'#ffeece57',.2)
+   shade(x+.92,z+h-.89,w-1.84,.62,.21)
+ }
+ function drawers(x,w,pink=false){
+   rect(x,4,w,31,'#412c22')
+   if(!pink)wood(x+.13,4.1,w-.26,30.8)
+   else rect(x+.13,4.1,w-.26,30.8,grad(x,4,0,31,'#bd9385','#d3ac9e','#dbbbae'))
+   for(const z of [16,27])line(x,z,x+w,z,'#36281fe0',.21)
+   for(const [b,h] of [[4,12],[16,11],[27,8]])bevel(x,b,w,h)
+   for(const z of [13.4,24.4,32.4])knob(x+w*.5,z)
+   shade(x,35,w,1.8)
+ }
+ function vase(x,z,h,pink=false){
+   let w=h*.34
+   const c=grad(x-w,z,w*2,0,...(pink?['#925750','#da9c90','#c87d76','#874f46']:['#aca087','#f3ead4','#dfd1b8','#9b8c76']))
+   oval(x,z+h*.38,w,h*.38,c)
+   rect(x-w*.48,z,w*.96,h*.19,c,.2)
+   rect(x-w*.41,z+h*.63,w*.82,h*.37,c,.15)
+   oval(x,z+h,w*.42,.18,'#776553')
+ }
+ function branches(x,z,n){
+   for(let i=0;i<6;i++){
+     let dx=(r()-.5)*n,dy=n*(.41+.65*r())
+     line(x,z,x+dx,z+dy,'#504330',.14)
+     for(let k=0;k<7;k++){
+       let a=.38+.1*k,d=k%2?1:-1
+       oval(x+a*dx+d*.7,z+dy*a+.4,1.25,.4,k%3?'#4e5b36':'#797f44',-d*.61)
+     }
+   }
+ }
+ function bowls(x,z,w,num=1){
+   for(let i=0;i<num;i++){
+     let y=z+i*w*.092
+     box(x-w*.5,y,w,w*.283)
+     oval(x,y+w*.31,w*.5,w*.31,grad(x-w*.5,y,w,0,'#a7987d','#fff6df','#e2d4b8','#b8a287'));ctx.restore()
+     line(x-w*.49,y+w*.28,x+w*.49,y+w*.28,'#886d55',.105)
+   }
+ }
+ function books(x,z){
+   let colors=['#cabba0','#57402f','#a67956','#dbcfb7','#625945']
+   colors.forEach((c,i)=>{
+     const h=6.5+r()*2.8
+     rect(x+i*1.37,z,1.31,h,c,.09)
+     line(x+i*1.37+.25,z+1,x+i*1.37+1,z+1,'#e9cd9e',.2)
+   })
+ }
+ function panel(x,z,w,h){
+   rect(x,z,w,h,'#2f3127')
+   rect(x+.095,z+.095,w-.19,h-.19,olive(x,z,w,h))
+   bevel(x,z,w,h)
+ }
+ function top(){
+   plaster(0,T,W,H-T)
+   shade(0,H,W,2,.08)
+   line(0,T,W,T,'#4b503b',.22)
+   shade(0,T,W,3.3,.32)
+ }
+ function corner(x,w){
+   wood(x,4,w,31)
+   bevel(x,4,w,31)
+   shade(x,35,w,2)
+ }
+ function marble(x,w){
+   stone(x,35,w,17)
+   shade(x,51,w,3)
+   rect(x,35,w,1.1,'#879383')
+   line(x,36,x+w,36,'#d6cfb7',.12)
+   rect(x,51,w,1.1,'#879b89')
+   line(x,52.1,x+w,52.1,'#d1cdb5',.13)
+ }
+ function tile(left,width){
+   box(left,52.12,width,T-52.12)
+   const th=T-52.12
+   rect(left,52.12,width,th,'#929b75')
+   let step=$('rib').checked?1.5:3
+   for(let x=left;x<left+width;x+=step){
+     rect(x,52.12,step-.1,th,$('rib').checked?grad(x,52,step,0,'#707e5d','#97a27e','#afba91','#8e996e'):(r()>.5?'#839069':'#8d9976'))
+   }
+   for(let z=64;z<T;z+=12)line(left,z,left+width,z,'#d7d8c367',.1)
+   ctx.restore()
+ }
+ function endPanel(x){
+   rect(x,0,25,4,'#513927')
+   wood(x,4,25,31)
+   shade(x,35,25,1.8)
+   rect(x,35,25,1.2,'#829483')
+   line(x,36.2,x+25,36.2,'#d6cfb7',.15)
+ }
+ function galley(reverse=false){
+   plaster(118,0,76,T)
+   rect(166,0,28,4,'#89896c')
+   if(!reverse){
+     endPanel(169)
+     stone(193,36,1,6)
+     branches(181,46,17);vase(181,36.2,10)
+   }else{
+     rect(166,0,28,4,'#89896c')
+     if(shift()===0){rect(173,51,14,20,'#765337');rect(173.7,51.7,12.6,18.6,'#e4d8c6')
+     rect(175,55,10,12,grad(175,55,3,10,'#7b654d','#c89775','#a9a785'))}
+   }
+   function arch(x,w,h){
+     ctx.beginPath();ctx.moveTo(x,Y(0));ctx.lineTo(x,Y(72))
+     ctx.bezierCurveTo(x,Y(72+(h-72)*.56),x+w*.22,Y(h),x+w*.5,Y(h))
+     ctx.bezierCurveTo(x+w*.78,Y(h),x+w,Y(72+(h-72)*.56),x+w,Y(72))
+     ctx.lineTo(x+w,Y(0));ctx.closePath();ctx.clip()
+   }
+   ctx.save();arch(118,48,93.5)
+   rect(118,0,48,94,grad(118,0,48,0,'#777e62','#676d56','#525740','#939377'))
+   ctx.save();arch(120,44,91)
+   rect(120,0,44,92,grad(120,20,42,35,'#bdb5a4','#f5ead7','#d7d1ba'))
+   rect(120,0,44,20,grad(120,0,0,20,'#dab997','#b99a78'))
+   for(let i=-5;i<6;i++)line(142+i*7,0,142+i*4,20,'#92684773',.15)
+   for(const z of [4,10,15,19])line(120,z,164,z,'#815b3845',.12)
+   if(reverse){
+     rect(120,20,44,3,'#9a8875')
+     rect(122,37,40,2,'#7a5136')
+     rect(140,14,4,23,'#71482e')
+     for(const x of [128,154]){
+       rect(x,14,1.3,20,'#7e5839');rect(x+6,14,1.3,20,'#7e5839')
+       rect(x,32,7.3,2,'#805337');rect(x,38,7.3,7,'#915e3b',1)
+     }
+     branches(140,48,13);vase(140,39,9,true)
+     line(142,91,142,65,'#4d392a',.33)
+     oval(142,65,7,4,'#995b53');rect(135,61,14,3.8,'#e9dcc7')
+     ctx.restore();ctx.restore();return
+   }
+   rect(120,20,44,2.5,'#6a604b')
+   for(let i=0;i<4;i++){
+     rect(120+i*11,22.5,10.94,20,'#938f75')
+     knob(125.5+i*11,39)
+   }
+   rect(120,42.5,44,1.2,'#ebdac1')
+   shade(120,42.5,44,2)
+   rect(130,50,24,24,'#b8a589')
+   rect(130.75,50.75,22.5,22.5,'#f7eeda')
+   rect(132,52,20,20,grad(132,52,8,20,'#7e8558','#bdc0a4','#e8e5cc'))
+   for(let i=0;i<80;i++)oval(133+r()*17,53+r()*9,1+r(),.8+r(),'#70825234',r())
+   vase(124,43.7,7,true);bowls(156,43.7,8,2)
+   shade(120,91,44,18,.18)
+   ctx.restore();ctx.restore()
+ }
+ function cooking(){
+   const mid=center
+   rect(0,0,118,4,'#483326')
+   wood(0,4,28,31)
+   shade(0,35,28,2)
+   line(25,4,25,35,'#473124',.18)
+   if($('spice').checked){
+     rect(28,4,13,31,'#492d20')
+     for(const [z,h,n] of [[5,9,2],[17,6,3],[26,5,3]]){
+       const size=10.8/n
+       for(let i=0;i<n;i++)jar(29.2+i*size,z+1.4,size-.45,h,['#bf7f34','#879059','#a84925'][i])
+       shelf(28.5,z+1.4,12)
+       rect(28.5,z+3,12,.55,bronze(28.5,z,12))
+     }
+   }else{
+     corner(28,13);knob(34.5,32)
+   }
+   drawers(41,cookLeft-41);drawers(cookLeft,36);drawers(cookRight,run-cookRight)
+   marble(0,118);tile(0,118)
+   rect(cookLeft,35.83,36,.61,'#191a19',.14)
+   shelf(0,67,turn)
+   for(const [x,w] of [[turn,hoodLeft-turn],[hoodRight,run-hoodRight]]){
+     shelf(x,67,w)
+     glow(x+w/2,63.5,16,.22)
+     if($('light').checked){
+       const cx=x+w/2,z=Math.min(T-5,Math.max(77,67+(T-67)*.55))
+       glow(cx,z-2,10,.63)
+       oval(cx,z+1.6,2.95,2.95,'#775035')
+       oval(cx,z-1.9,2.18,2.18,grad(cx,z-3,0,4,'#ffefd2','#fff7dd','#cfa978'))
+       box(cx-4.5,z-.6,9,3.2)
+       oval(cx,z-.8,4.4,2.6,bronze(cx-4.4,z,8.8));ctx.restore()
+     }
+   }
+   books(4,67);bowls(31,67,7.8,4)
+   vase(9,52.1,7.6)
+   ctx.save()
+   bowls(98.6,67,7,3);vase(112,67,7.5,true)
+   for(let i=0;i<3;i++)rect(28+i*4.4,52.1,3.4,6-i*.7,bronze(28+i*4.4,52,3.4),.6)
+   vase(109,52.1,6.6);bowls(101,52.1,6.2)
+   ctx.save()
+
+   shade(hoodLeft-.5,66,43,6,.35)
+   box(hoodLeft,66,42,T-66)
+   plaster(hoodLeft,66,42,T-66)
+   rect(hoodLeft,66,42,T-66,grad(hoodLeft,66,42,0,'#30322166','#ffffef08','#ffde9b03','#ffffff03','#ffffdf0b','#3135216b'))
+   rect(hoodLeft,66,42,1.5,grad(hoodLeft,66,0,1.5,'#51564177','#666e4700'))
+   ctx.restore()
+   glow(mid-10,64,13,.39);glow(mid+10,64,13,.39)
+   ctx.restore()
+   bowls(33.5,36.1,11,1)
+   for(let i=0;i<5;i++)oval(30.3+i*1.6,39.4+(i%2),1.32,1.26,i%2?'#cf7927':'#dc9a34')
+   ctx.restore()
+   rect(0,36,5,T-36,grad(0,36,5,0,'#372a1e55','#3c271900'))
+   galley()
+   top()
+ }
+ function kettle(x){
+   rect(x-4.2,36.2,8.4,1,'#302a24',.4)
+   ctx.beginPath();ctx.ellipse(x+3.8,Y(41.7),2.7,3.4,0,0,Math.PI*2)
+   ctx.strokeStyle='#4a3022';ctx.lineWidth=.92;ctx.stroke()
+   ctx.beginPath();ctx.moveTo(x-3,Y(40));ctx.lineTo(x-6,Y(44.5));ctx.lineTo(x-3,Y(44));ctx.closePath()
+   ctx.fillStyle='#e6ddc8';ctx.fill()
+   rect(x-3.8,37.1,7.6,8.6,grad(x-3.8,40,7.6,0,'#b4a38a','#f7efdc','#d4c1a6'),1.8)
+   rect(x-3,45.6,6,.44,'#584330');knob(x,46.4)
+ }
+ function jar(x,z,w,h,c){
+   rect(x,z,w,h,'#efe8de94',.64)
+   rect(x+.25,z+.32,w-.5,h*.74,c,.45)
+   rect(x,z+h-.45,w,1,'#9a6845',.25)
+   rect(x+w*.16,z+h*.32,w*.68,h*.28,'#fdf2dc',.12)
+   line(x+w*.29,z+h*.46,x+w*.71,z+h*.46,'#674934',.2)
+ }
+ function west(){
+   const tea=+$('tea').value,pantry=+$('pantry').value
+   const start=15+tea,end=99-pantry,bay=end-start,cap=84
+   rect(0,0,157,T,'#372b23')
+   for(const [x,w] of [[15,tea],[start,bay/2],[start+bay/2,bay/2],[end,pantry],[99,30]])panel(x,cap,w,T-cap)
+   wood(0,35,15,T-35);shade(0,T,15,11)
+   drawers(0,15)
+   wood(0,4,3.2,31)
+   rect(0,4,3.2,31,grad(0,4,3.2,0,'#2d170daf','#f6bb7840','#ffffff00'))
+   for(const z of [58,73])shelf(0,z,15)
+   stone(0,35,15,1.2)
+   glow(7,54,12,.38)
+   branches(7,45,11);vase(7,36,9,true);books(6,58);bowls(7,73,8,2)
+   drawers(15,tea)
+   stone(15,35,tea,1.2)
+   panel(15,61,tea,23)
+   if($('open').checked){
+     wood(15,36.2,tea,24.8)
+     rect(17.3,36.2,tea-4.6,24.8,'#bf887e')
+     shade(17.3,61,tea-4.6,5)
+     glow(15+tea/2,58,16,.55)
+     kettle(15+tea/2-.9)
+     jar(18.3,36.3,3.4,4.6,'#70533c')
+     for(const x of [15.7,start-1.65]){
+       rect(x,36.2,.96,24.8,'#515a42')
+       rect(x+.22,41,.44,8,bronze(x,41,1),.18)
+     }
+   }else{
+     panel(15,36.2,tea/2,24.8);panel(15+tea/2,36.2,tea/2,24.8)
+     for(const x of [14+tea/2,16+tea/2])rect(x-.24,41,.48,8,bronze(x-.24,41,.48),.18)
+   }
+   wood(start,35,bay,49)
+   box(start+1.2,36,bay-2.4,46.8)
+   stone(start,35,bay,49)
+   shade(start,83,bay,12,.5)
+   rect(start,36,bay,47,grad(start,36,bay,0,'#4d311f55','#43281100','#43281100','#43281100','#43281155'))
+   shelf(start,56,bay);shelf(start,68.5,bay)
+   glow(start+bay/2,53,22,.46)
+   books(start+3,56);bowls(start+bay*.51,56,8,4);vase(end-6,56,8)
+   bowls(start+9,68.5,9,3);vase(start+bay*.60,68.5,8,true);bowls(end-5,68.5,5.6)
+   ctx.restore()
+   drawers(start,bay/2,$('pink').checked);drawers(start+bay/2,bay/2,$('pink').checked)
+   stone(start,35,bay,1.2)
+   line(start,36.2,end,36.2,'#ffefd5',.17)
+   if($('bake').checked){
+     wood(end,4,pantry,80)
+     rect(end+1,5,pantry-2,78,'#543829')
+     for(const z of [5,20,34,47,59,71]){
+       shelf(end+.8,z+1.1,pantry-1.6)
+       const w=(pantry-3.8)/2
+       jar(end+1.5,z+1.1,w,z<34?10:7.7,z<34?'#f5e1c2':'#bd8854')
+       jar(end+2.3+w,z+1.1,w,z<34?9:6,z%2?'#e3ca9d':'#b98f66')
+       rect(end+1,z+1.2,pantry-2,.7,bronze(end+1,z+1,pantry-2))
+     }
+   }else{
+     panel(end,4,pantry,80)
+     rect(end+2,34,.6,16,bronze(end+2,34,.6))
+   }
+   marble(132,25);tile(132,25);shelf(132,67,25)
+   wood(132,4,25,31);shade(132,35,25,2)
+   rect(129,4,3,T-4,olive(129,4,3,T-4))
+   bowls(144,67,9,4)
+   rect(132,36,6,T-36,grad(132,36,6,0,'#331a0e55','#42251100'))
+   panel(99,70,30,14)
+   ctx.save()
+   panel(99,4,30,16)
+   knob(114,16)
+   for(let z of [20,45]){
+     rect(99.2,z,29.6,24.95,grad(99.2,z,29,22,'#141415','#343433','#141312'))
+     rect(101.4,z+2.1,25.2,14.2,grad(101,z,22,17,'#100f0e','#242220','#121211'),.6)
+     for(let k=0;k<3;k++)line(103,z+5+k*3,125,z+5+k*3,'#524942',.17)
+     rect(100.6,z+18.2,26.8,.88,'#8f8980',.22)
+     rect(99.3,z+19.8,29.4,5,'#171717')
+     for(const x of [103,125])oval(x,z+22.3,1.12,1.12,'#494642')
+     for(let k=0;k<5;k++)rect(112+k*.84,z+22,.45,.8,'#e6d6be')
+   }
+   ctx.restore()
+   top()
+ }
+ function storage(){
+   const total=+$('fridge').value,p=90+shift()-total,f=total===72?36:30
+   rect(0,0,118+shift(),T,'#422f22')
+   plaster(0,36,25,T-36)
+   endPanel(0)
+   stone(0,36,1,6)
+   shelf(0,57,25);shelf(0,72,25)
+   glow(12,54,14,.4);bowls(6,72,8,3);books(15,72);bowls(18,57,8,2)
+   vase(7,57,9,true)
+   rect(4,36.2,15,8,grad(4,36,15,0,'#756f62','#ded7c3','#968d7f'),1.6)
+   rect(5,36,13,1,'#2d2720')
+   knob(16,40)
+   line(6,43.7,17,43.7,'#493d2e',.3)
+   const count=p>24?2:1
+   for(let i=0;i<count;i++){
+     panel(25+i*p/count,4,p/count,80)
+     panel(25+i*p/count,84,p/count,12)
+     knob(count===2?25+p/2+(i===0?-2:2):25+p-2,43)
+   }
+   wood(25+p,4,total+3,T-4)
+   const x=26.5+p
+   for(const [left,w,side] of [[x,f,1],[x+f,total-f,-1]]){
+     for(const [z,h] of [[4,80],[84,12]]){
+       rect(left,z,w,h,'#322517')
+       wood(left+.12,z+.12,w-.24,h-.24);bevel(left,z,w,h)
+     }
+     const k=side===1?left+w-2.4:left+2.4
+     rect(k,32,.88,34,bronze(k,32,.88),.23)
+   }
+   ctx.save();ctx.translate(shift(),0);galley(true);ctx.restore();top()
+ }
+ function windowBay(x){
+   rect(x-25,36,50,51,'#6c6b52')
+   rect(x-24.3,36,48.6,50,grad(x-24,36,48,0,'#575a42','#d9d6b8','#b2b296','#757657'))
+   rect(x-22.8,37.7,45.6,46.8,'#aa9c7f')
+   rect(x-22,38.3,44,45.3,'#f2e9d4')
+   box(x-21,39.2,42,43.4)
+   rect(x-21,39.2,42,43.4,grad(x,40,0,43,'#718158','#ccd6aa','#f8f1d9','#c4d3ce'))
+   for(let i=0;i<16;i++){
+     let base=x-25+r()*50,height=11+r()*19,dx=r()*14-7
+     line(base,39,base+dx,39+height,'#665b4259',.8)
+     for(let j=0;j<55;j++){
+       let angle=r()*6.283,rad=r()*10
+       oval(base+dx+Math.sin(angle)*rad,39+height+Math.cos(angle)*rad,1.6+r()*2.4,.9+r()*2.6,['#c8d39f50','#78885c59','#445d3d4a','#f1e6a646'][j%4],angle)
+     }
+   }
+   rect(x-21,39.2,42,43.4,grad(x-21,39,35,37,'#fbefd030','#ffffff10','#fffcec61'))
+   ctx.restore()
+   rect(x-24,36,48,2.5,grad(x,36,0,2.5,'#9bab96','#d5d4b8','#748974'))
+   vase(x+16,38.5,5.6,true)
+   rect(x-18,35.7,36,.75,'#495052')
+   line(x-17.8,36.4,x+17.8,36.4,'#e4dfd1',.2)
+   rect(x-3.2,36,1.4,10,bronze(x-3.2,36,1.4))
+   ctx.beginPath();ctx.arc(x+.6,Y(46),3.1,Math.PI,Math.PI*2)
+   ctx.lineWidth=1.12;ctx.strokeStyle=bronze(x-2.5,46,6.2);ctx.stroke()
+   rect(x+3.1,43.2,1.2,3,bronze(x+3.1,43,1.2))
+   rect(x-3.9,36,2.8,.7,'#956b41')
+   line(x-2.6,39,x-5,41.7,'#af8449',.57)
+   for(const left of [x-21,x]){
+     corner(left,21);knob(left+(left===x?2.6:18.4),31)
+   }
+ }
+ function pullOut(x,w,type){
+   if(!$('bins').checked){
+     corner(x,w);knob(x+w/2,32);return
+   }
+   rect(x,4,w,31,'#593322');rect(x+1,5,w-2,29,'#372820')
+   if(type===2){
+     for(let i=0;i<5;i++)rect(x+1.7+i*2,6.5,1.45,16+i*1.8,['#8b6643','#c1905b','#857b74','#4d4a47','#cc9d6d'][i],.45)
+   }else{
+     rect(x+1.7,7,w-3.4,20,grad(x+1,7,w,0,'#40433f',type?'#a5b4a2':'#949590','#454943'),.65)
+     rect(x+1.3,26,w-2.6,1.5,'#bcc0b8',.28)
+     rect(x+w*.3,22,w*.4,1.1,'#484942',.32)
+   }
+   wood(x+.6,5.5,w-1.2,2,true)
+   rect(x+.6,8.2,w-1.2,.65,'#c7b092')
+ }
+ function sinks(){
+   plaster(0,36,W,T-36)
+   rect(0,0,W,4,'#422f22')
+   pullOut(0,s1-45,1);wood(172,4,25,31)
+   shade(172,35,25,2)
+   stone(0,35,W,7)
+   rect(0,41.4,W,.85,'#98a68c')
+   line(0,42.25,W,42.25,'#dfd9bf',.15)
+   shade(0,41.4,W,1.4)
+   rect(0,35,W,1.2,'#879383')
+   line(0,36.2,W,36.2,'#e3decc',.15)
+   for(const left of [s1-45,s2-45]){
+     corner(left,24)
+     rect(left+4,31.7,16,.7,bronze(left+4,31,16))
+   }
+   pullOut(s1+21,s2-s1-66,0)
+   pullOut(s2+21,172-s2-21,2)
+   windowBay(s1);windowBay(s2)
+   shelf(185,57,12);shelf(185,72,12)
+   glow(191,54,9,.32);bowls(191,72,8,3)
+   vase(191,57,9,true)
+   branches(98.5,45,12);vase(98.5,36.2,9)
+   rect(178,36.2,14,8,grad(178,36,14,0,'#756f62','#ded7c3','#968d7f'),1.6)
+   rect(179,36,12,1,'#2d2720');knob(189,40)
+   branches(10,46.2,17);vase(10,36.2,10)
+   top()
+ }
+ function floorPlan(){
+   const p=+$('pantry').value,tea=+$('tea').value,cold=+$('fridge').value
+   ctx.save();ctx.translate(0,H);ctx.scale(1,-1)
+   rect(0,0,W,H,'#e0c6a5')
+   for(let x=0;x<W;x+=8){
+     rect(x,0,7.95,H,r()<.5?'#f9e6c734':'#bf804616')
+     line(x,0,x,H,'#95674661',.12)
+     for(let z=r()*78;z<H;z+=78)line(x,z,x+8,z,'#80533065',.13)
+     for(let k=0;k<25;k++){
+       let u=x+r()*8,v=r()*H;line(u,v,u+.13,v+8+r()*35,'#85563118',.07)
+     }
+   }
+   function block(x,y,w,h,fill){
+     rect(x-.16,y-.16,w+.32,h+.32,'#443424')
+     rect(x+.1,y+.1,w-.2,h-.2,fill)
+   }
+   function counter(x,y,w,h){
+     rect(x-.1,y-.1,w+.2,h+.2,'#354a3d')
+     stone(x,y,w,h)
+   }
+   const sage='#747c60',walnut='#86553b'
+   counter(0,0,118,25)
+   block(0,25,25,3,sage)
+   block(0,28,25,30,sage);block(0,58,25,p,sage)
+   ctx.save()
+   ctx.beginPath();ctx.roundRect(0,H-157,25,99-p,[0,4,0,0]);ctx.clip()
+   stone(0,58+p,25,99-p)
+   ctx.restore()
+   for(const a of [142-tea,142])line(0,a,25,a,'#2e352a',.28)
+   line(24.5,142-tea,24.5,142,'#64694c',.75)
+   rect(25,31,1,24,'#242625')
+   line(27,34,27,52,'#302e2c',.98)
+   const x=cookLeft
+   ctx.save()
+   ctx.setLineDash([1.1,.85])
+   line(turn,0,turn,25,'#fbf2d9',.37)
+   ctx.restore()
+   rect(x,3.5,36,19,'#252522',.6)
+   for(const a of [x+8.5,x+27.5])for(const b of [8.7,17.4]){
+     oval(a,b,3.95,3.95,'#595957');oval(a,b,3.73,3.73,'#222622')
+   }
+   if($('rack').checked){
+     block(1,1,39.5,23,'#956a49')
+     rect(2,2,37.5,21,'#4c392d')
+     for(const x1 of [3,15]){
+       rect(x1,3,11,19,'#bf9364')
+       for(let j=0;j<3;j++)for(let i=0;i<2;i++){
+         oval(x1+2.9+5.2*i,6.2+j*6.3,2.35,2.35,'#684736')
+         oval(x1+2.9+5.2*i,6.2+j*6.3,2,2,['#eece99','#bc8663','#7e8849'][j])
+       }
+     }
+     rect(27,3,11.7,19,'#936b49')
+     for(const z of [4,21])line(28,z,38,z,'#d8c4a8',.53)
+     line(22,12,35,12,'#fff6e2',.79)
+     for(const s of [-1,1])line(35,12,32,12+s*2,'#fff6e2',.79)
+     block(28,24.9,13,21,walnut)
+     rect(29,25,11,20,'#4b3326')
+     for(let i=0;i<3;i++)for(let j=0;j<5;j++){
+       oval(31+i*3.45,27+j*4,1.47,1.47,'#d8bf96')
+       oval(31+i*3.45,27+j*4,1.2,1.2,['#8e402b','#778448','#d39b49'][(i+j)%3])
+     }
+     rect(28,45,13,1.2,'#794531')
+     oval(34.5,46.6,.8,.8,'#a57946')
+   }
+   counter(169,0,25,197)
+   for(const center of [s1,s2]){
+     rect(173,center-18,17.8,36,'#bebfae',.65)
+     rect(173.7,center-17.4,16.4,34.8,grad(174,center,16,0,'#394042','#818984','#525956'),.6)
+     oval(185,center,1.6,1.6,'#c1c1b8');oval(185,center,1.2,1.2,'#383d39')
+     oval(192,center,1.25,1.25,'#a97639')
+     line(192,center,185,center,'#e1bf85',.84)
+     rect(192.8,center-25,1.2,50,'#e4eee3')
+     line(193.1,center-25,193.1,center+25,'#85a6a3',.42)
+   }
+   rect(177,177,9,15,'#c9c3b4',1.4)
+   for(let i=0;i<2;i++)line(180+i*3,179,180+i*3,190,'#48423e',.7)
+   const fridge=cold===60?30:36,d=shift()
+   ctx.save();ctx.translate(-d,0)
+   block(76,172,1.5,25,walnut)
+   block(77.5,172,fridge,25,walnut)
+   block(77.5+fridge,172,cold-fridge,25,walnut)
+   block(77.5+cold,172,1.5,25,walnut)
+   block(79+cold,172,90+d-cold,25,sage)
+   for(const a of [77.5+fridge-3,77.5+fridge+3])line(a,169.7,a,171.9,'#8f6137',1.25)
+   ctx.restore()
+   if($('island').checked){
+     for(const cy of [74.5,98.5,122.5]){
+       oval(75,cy,8,8,'#65432b');oval(75,cy,7.6,7.6,'#a97455')
+       oval(75,cy,6.6,6.6,'#94654a')
+       line(68,cy-5,68,cy+5,'#653f26',1.4)
+     }
+     ctx.save();ctx.beginPath();ctx.roundRect(79,H-134.5,48,72,3.7);ctx.clip()
+     stone(79,62.5,48,72)
+     ctx.restore()
+     ctx.beginPath();ctx.roundRect(79,H-134.5,48,72,3.7)
+     ctx.strokeStyle='#394b3d';ctx.lineWidth=.46;ctx.stroke()
+   }
+   const wall='#484638'
+   for(const [a,b,c,last] of [[0,0,118,0],[166,0,194,0],[0,0,0,157],[194,0,194,s1-25],[194,s1+25,194,s2-25],[194,s2+25,194,197],[0,197,28-d,197],[76-d,197,194,197]])line(a,b,c,last,wall,1.6)
+   if($('access').checked){
+     function arrow(x,y,dx,dy){
+       const a=x+dx*7,b=y+dy*7
+       for(const [col,t] of [['#f8edd4',1.65],['#352c24',.8]]){
+         line(x,y,a,b,col,t)
+         for(const s of [-1,1])line(a,b,a-2.3*dx+s*dy*1.74,b-2.3*dy+s*dx*1.74,col,t)
+       }
+     }
+     for(const z of [(s1-45)/2,s1-33,s1,(s1+s2-24)/2,s2-33,s2,(s2+21+172)/2])arrow(169,z,-1,0)
+     for(const z of [58+p*.5,100+(p-tea)/2,142-tea*.5,149])arrow(25,z,1,0)
+     if(!$('rack').checked)arrow(25,43,1,0)
+     for(const a of [$('rack').checked?null:34.5,(41+cookLeft)/2,center,(cookRight+run)/2].filter(Boolean))arrow(a,25,0,1)
+     for(const a of [77.5+fridge/2-d,77.5+fridge+(cold-fridge)/2-d,124+(cold-d)/2])arrow(a,172,0,-1)
+   }
+   ctx.restore()
+   const unit=Number.parseFloat(getComputedStyle(root).fontSize)||14
+   const f=unit*W/Math.max(280,cv.getBoundingClientRect().width)
+   function label(x,y,txt,angle=0){
+     ctx.save();ctx.translate(x,y);ctx.rotate(angle)
+     ctx.fillStyle='#392a1e';ctx.font='500 '+f+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(txt,0,0);ctx.restore()
+   }
+   label(142,8,'Galley')
+   label(52-d,189,'Dining')
+   const gapWidth=51-d
+   const offset=gapWidth>40||f<6?0:-1.5
+   const mark='#48311e'
+   const y=165
+   ctx.save();ctx.translate(0,H);ctx.scale(1,-1)
+   line(25,157,25,y+2,mark,.32);line(76-d,y-2,76-d,172,mark,.32)
+   line(25,y,76-d,y,mark,.37)
+   for(const end of [25,76-d])line(end-1.1,y+1.4,end+1.1,y-1.4,mark,.54)
+   ctx.restore()
+   label(25+gapWidth/2,y-f*.86+offset,gapWidth+'″')
+   label(144,98.5,'Sinks',-Math.PI/2)
+   label($('rack').checked?52:46,48,'Ovens',-Math.PI/2)
+   if($('island').checked&&f<5){
+     label(103,44,'37½″');label(103,153,'37½″')
+     label(148,65,'42″')
+   }
+ }
+ function draw(){
+   seed=76;H=plan?197:108;T=96;W=plan?194:east?197:north||south?194:157
+   scale=plan?7:10;cv.width=W*scale;cv.height=H*scale
+   ctx.setTransform(scale,0,0,scale,0,0)
+   if(plan)floorPlan();else if(east)sinks();else if(south)storage();else if(north)cooking();else west()
+   const img=ctx.getImageData(0,0,cv.width,cv.height),d=img.data
+   const dark=matchMedia('(prefers-color-scheme: dark)').matches
+   for(let i=0;i<d.length;i+=4){
+     const noise=(r()-.5)*10+(dark?-2:1)
+     d[i]+=noise;d[i+1]+=noise;d[i+2]+=noise
+   }
+   ctx.putImageData(img,0,0)
+   $('n').setAttribute('aria-pressed',String(north));$('w').setAttribute('aria-pressed',String(!north))
+   $('a').setAttribute('aria-pressed',String(south));$('w').setAttribute('aria-pressed',String(!north&&!south&&!east));$('e').setAttribute('aria-pressed',String(east))
+   $('plan').setAttribute('aria-pressed',String(plan));$('plancontrols').hidden=!plan
+   $('position').hidden=!plan&&!south
+   $('east').hidden=!east
+   $('measure').hidden=!north&&!plan
+   $('measure').style.width=(100*run/W)+'%'
+   $('measure').style.gridTemplateColumns=[turn,cookLeft-turn,36,run-cookRight].map(n=>n+'fr').join(' ')
+   $('west').hidden=north||south||east||plan;$('north').hidden=!north;$('south').hidden=!south
+   $('w').setAttribute('aria-pressed',String(!north&&!east&&!south&&!plan))
+   if(plan){
+     $('dims').replaceChildren(...['North ↑','48″ dining arch',(51-shift())+'″ cabinet offset','South pantry · '+(90+shift()-Number($('fridge').value))+'″'].map(t=>{const s=document.createElement('span');s.textContent=t;return s}))
+     $('detail').textContent=$('rack').checked?'Corner cutaway · Sliding ingredient trays behind spice rack · Rack and oven doors share opening space':$('island').checked?'Estimated island clearances · 37½″ north and south · 42″ east · 54″ west before stools':'Full-length east counter · Blind corner beside south pantry'
+     cv.setAttribute('aria-label','Plan looking down. The east counter runs continuously between the north wall and south wall. The galley arch separates it from the cooking counter. The south pantry meets the side of the sink run.')
+     return
+   }
+   if(east){
+     $('dims').replaceChildren(...['41⅔″ counter','36″ sink','41⅔″ counter','36″ sink','41⅔″ counter'].map(t=>{const s=document.createElement('span');s.textContent=t;return s}))
+     $('detail').textContent='Pull-outs from left to right · 14⅔″ recycling · 11⅔″ trash · 13⅔″ trays and boards'
+     cv.setAttribute('aria-label','Two workstation sinks and two paneled dishwashers with pull-outs for recycling, trash and cutting boards. South shelves seen end-on at right.')
+     return
+   }
+   const tea=+$('tea').value,p=+$('pantry').value,cold=+$('fridge').value
+   const parts=south?['25″ east end panel',(90+shift()-cold)+'″ pantry',cold+'″ refrigeration','48″ dining arch']:north?['25″ corner','28½″ left','36″ induction','28½″ right','48″ galley arch','25″ east end panel']:['15″ shelves',tea+'″ tea',(84-tea-p)+'″ prep',p+'″ pantry','30″ ovens','28″ corner']
+   $('dims').replaceChildren(...parts.map(t=>{const s=document.createElement('span');s.textContent=t;return s}))
+   $('detail').textContent=south?'Two 25″ walnut shelves on the south wall meet the pantry above the east countertop.':north?'93″ usable counter run · Cooktop and 42″ hood centered 71½″ from the west wall':'157″ estimated run · 28″ corner includes a 3″ spacer and 25″ shared with the north counter'
+   cv.setAttribute('aria-label',south?'South elevation with open appliance nook, green pantry, paneled freezer and refrigerator and dining arch.':north?'North elevation with a single centered induction cooktop, a spice rack to its left, continuous green marble, walnut shelves, limewash hood and galley arch to the right.':'West elevation with shelves, tea cabinet with drawers, dry prep counter, baking pantry, double ovens and corner worktop.')
+ }
+ function save(){
+   draw()
+   const modelContent={elevationStudy:Object.fromEntries(options.map(k=>[k,$(k).type==='checkbox'?$(k).checked:$(k).value]))}
+   try{localStorage.setItem("moncado-plan",JSON.stringify({modelContent,privateContent:{north,south,east,plan}}))}catch{}
+ }
+ function restore(s){
+   const a=s?.modelContent?.elevationStudy
+   if(a){
+     for(const k of options){
+       if($(k).type==='checkbox'&&typeof a[k]==='boolean')$(k).checked=a[k]
+       else if($(k).options&&Array.from($(k).options).some(o=>o.value===a[k]))$(k).value=a[k]
+     }
+     plan=s?.privateContent?.plan===true
+     east=!plan&&s?.privateContent?.east===true
+     south=!east&&s?.privateContent?.south===true
+     north=!plan&&!east&&!south&&s?.privateContent?.north!==false
+   }
+   draw()
+ }
+ for(const k of ['n','w','a','e','plan'])$(k).onclick=()=>{plan=k==='plan';north=k==='n';east=k==='e';south=k==='a';save()}
+ let priorWidth=0
+ new ResizeObserver(()=>{if(cv.clientWidth!==priorWidth){priorWidth=cv.clientWidth;if(plan)draw()}}).observe(root)
+ for(const k of options)$(k).onchange=save
+ let settings
+ try{settings=JSON.parse(localStorage.getItem("moncado-plan"))}catch{}
+ restore(settings)
+ $('plan').click()
+})()
+</script>
+
+
+
+
+
+</html>

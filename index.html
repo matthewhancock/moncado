@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f7f2">
+<meta name="description" content="Explore the Moncado home through room renderings, guided walkthroughs, interactive plans and 3D models.">
+<title>Moncado</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<script defer src="rooms.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<header class="mast">
+ <a class="wordmark" href="#kitchen"><img alt="" src="mark.svg" width="38" height="38">Moncado</a>
+ <nav id="rooms" aria-label="Rooms"></nav>
+ <div class="utilities"><button data-action="plans" data-icon="plan">Plans</button><button data-action="gallery" data-icon="grid">Gallery</button></div>
+</header>
+<main>
+ <section aria-label="Room renderings" id="showcase">
+  <div id="hero">
+   <img id="photo" fetchpriority="high" alt="">
+   <button data-action="expand" data-icon="expand" aria-label="Enlarge current view" title="Enlarge view" class="circle glass expand"></button>
+   <div class="intro">
+    <div id="palette" class="eyebrow"></div>
+    <h1 id="title" aria-live="polite"></h1>
+    <div class="actions"><button data-action="video" class="pill light" data-icon="play">Walkthrough <span id="duration"></span></button><button id="interactive" class="pill glass"></button></div>
+   </div>
+   <div id="carousel"><span id="count"></span><button data-step="-1" class="circle glass" data-icon="prev" aria-label="Previous view"></button><button data-step="1" class="circle glass" data-icon="next" aria-label="Next view"></button></div>
+  </div>
+  <div id="strip" aria-label="Choose a view"></div>
+ </section>
+ <section class="chapter" id="about"></section>
+ <section class="collection"><div class="section-head"><h2>Model views</h2><button data-action="gallery" data-icon="grid">View gallery</button></div><div id="model" class="grid"></div></section>
+ <section class="collection"><div class="section-head"><h2>Plans & drawings</h2></div><div id="drawings"></div></section>
+</main>
+<footer><div><a class="wordmark" href="#kitchen"><img alt="" src="mark.svg" width="28" height="28">Moncado</a><p>Concept renderings and model views may differ. Verify dimensions on site before construction.</p></div><div class="footlinks"><button data-action="archive" data-icon="layers">Design studies</button><a id="blend" download data-icon="download">Blender model</a><a href="#showcase" data-icon="up" id="back">Back to top</a></div></footer>
+<dialog id="overlay" aria-labelledby="heading"><div class="bar"><button data-action="return" class="circle" id="return" data-icon="prev" aria-label="Go back"></button><h2 id="heading"></h2><div id="tools"></div><button data-action="close" aria-label="Close" data-icon="close" class="circle" autofocus></button></div><div id="body"></div></dialog>
+<noscript>Please enable JavaScript to browse the room galleries.</noscript>
+</body></html>

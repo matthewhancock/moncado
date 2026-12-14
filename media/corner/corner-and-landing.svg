@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 332 226" width="1660" height="1130" role="img" aria-labelledby="title">
+<title id="title">Bedroom door, L-shaped wardrobe, laundry and stair landing in plan</title>
+<defs>
+<pattern id="grain" width="3.8" height="24" patternUnits="userSpaceOnUse"><path stroke="#865238" stroke-width=".33" d="M1.9 3v18"/></pattern>
+<pattern id="stair" width="39" height="6" patternUnits="userSpaceOnUse"><path fill="#ead7bd" stroke="#a78768" stroke-width=".4" d="M0 0h39v6H0z"/></pattern>
+<marker id="a" markerWidth="4" markerHeight="4" refX="2" refY="2" orient="auto-start-reverse"><path fill="#703853" d="M0 0L4 2L0 4Z"/></marker>
+</defs>
+<style>text{fill:#382e28;font:4.3px 'Segoe UI',sans-serif;text-anchor:middle}.bold{font-weight:650}.dim{font-weight:650;fill:#703853}.white{fill:#fffdf3}.eyebrow{font-size:3.6px;font-weight:bold;letter-spacing:.56px}.frame{stroke:#3e3834;fill:none;stroke-width:1.1}.arrow{stroke:#703853;stroke-width:.52;fill:none;marker-start:url(#a);marker-end:url(#a)}.line{fill:none;stroke:#826f60;stroke-width:.42}.box{fill:#e3d4bf;stroke:#9a8774;stroke-width:.42}.small{font-size:3.65px}</style>
+<rect width="332" height="226" fill="#faf7ef"/>
+<g transform="translate(-98 -33)">
+<path fill="#f3e9d8" d="M105 40H295V128H195V220H105Z"/>
+<path fill="#efede7" d="M300 40H414V128H300Z"/>
+<path fill="#e9e6db" d="M200 133H414V220H200Z"/>
+<path fill="#423c35" d="M195 128H414V133H200V170H195Z M195 204H200V220H195Z M295 40H300V66H295Z M295 102H300V128H295Z M414 128H419V168H414Z M414 207H419V225H410V220H414Z M105 220H200V225H105Z M239 220H362V225H239Z"/>
+<path fill="#763f52" d="M195 40H219V64H195Z"/><path fill="#d7a77e" d="M197 40H217V62H197Z"/>
+<circle fill="#8b8954" cx="231" cy="43" r="9.4"/>
+<text x="207" y="53" class="small">Vanity</text>
+<text x="141" y="77" class="eyebrow">BEDROOM</text>
+<text x="353" y="87" class="eyebrow">BATHROOM</text>
+<path fill="#e0d6c3" d="M305 104H389V128H305Z"/><g fill="#faf7ef"><rect x="316" y="108" width="20" height="14" rx="2"/><rect x="358" y="108" width="20" height="14" rx="2"/></g>
+<path class="line" d="M300 66a36 36 0 0 1 36 36"/><path class="frame" d="M300 101H336"/>
+<path fill="#c49670" d="M171 104H295V128H171Z"/><path fill="url(#grain)" d="M195 104H295V128H195Z"/>
+<path fill="#a56849" d="M171 104H195V140H171Z"/><rect x="104" y="-195" width="36" height="24" fill="url(#grain)" transform="rotate(90)"/>
+<path fill="#72794f" d="M171 140H195V164H171Z"/>
+<path class="frame" d="M171 164V104H295V128H195V164Z M195 128V104 M171 140H195 M228 104V128M262 104V128"/>
+<rect fill="#f8ecd9" x="212" y="112" width="66" height="8" rx="1.7"/><text x="245" y="117.5" class="bold">100″ wardrobe · 24″ deep</text>
+<text x="142" y="121" class="bold">36″ hanging</text><path class="line" d="M156 120H180"/>
+<text x="140" y="151" class="bold">24″ drawers</text><text x="140" y="156" class="small">and folded clothes</text><path class="line" d="M157 150H180"/>
+<path class="arrow" d="M165 105V163"/><text transform="translate(162 134) rotate(-90)" class="dim">60″</text>
+<path class="arrow" d="M206 65V103"/><text class="dim" x="224" y="85">40″ clear</text>
+<path d="M246 84H315m-5-3 5 3-5 3" stroke="#797d54" stroke-width=".7" fill="none"/>
+<text x="182" y="169" class="dim small">6″ gap</text>
+<path class="line" stroke-dasharray="1.2 1.1" d="M195 170A34 34 0 0 0 161 204"/>
+<path class="frame" d="M195 203H161"/><text x="178" y="191" class="small">34″ door</text>
+<path class="box" d="M108 196H156V220H108Z"/><text x="132" y="210">East desk</text>
+<rect x="200" y="133" width="58.5" height="27" class="box"/><text x="229" y="148">Storage</text>
+<rect x="258.5" y="133" width="54" height="30" class="box"/><path d="M285.5 133v30" class="line"/><text x="272" y="149">Washer</text><text x="299" y="149">Dryer</text>
+<rect x="312.5" y="133" width="34" height="28" class="box"/><text x="329.5" y="149">Folding</text>
+<rect x="346.5" y="133" width="19.5" height="30" fill="#8b8762"/><text class="small white" x="356" y="146">Tall</text><text class="small white" x="356" y="151">cabinet</text>
+<rect x="366" y="133" width="48" height="29" class="box"/><path d="M370 162V137H410V158H392" fill="none" stroke="#fffaf1" stroke-width="2"/><text x="390" y="149">Dog wash</text>
+<rect x="264" y="208" width="98" height="12" class="box"/><text x="313" y="215.6" class="bold">12″ shallow cabinets</text>
+<path d="M264 207H362 M264 164H362" stroke="#9d8977" stroke-dasharray="1 1" stroke-width=".45"/>
+<rect x="200" y="163" width="64" height="57" fill="#dadfca"/>
+<text x="232" y="180" class="bold">Stair approach</text>
+<path class="arrow" d="M201 187H263"/><text x="232" y="193" class="dim">64″ to first cabinet</text>
+<path class="arrow" d="M337 165.3V206"/><text x="352" y="185" class="dim">≈ 42″</text><text x="352" y="191" class="small">closed</text>
+<path d="M285.5 163.5h27v15h-27z" fill="#f0dbc7" stroke="#926b58" stroke-width=".5" stroke-dasharray="1.2 .9"/><text x="299" y="172" class="small">Shelf out</text>
+<path class="arrow" d="M299 179.5V206"/><text x="313" y="194" class="dim">≈ 27″</text>
+<path stroke="#8a785a" stroke-width="1" d="M416 168V207"/>
+<text x="392" y="188" class="small">Dutch door →</text>
+<rect x="200" y="220" width="39" height="25" fill="url(#stair)"/>
+<path d="M219 242V205m-3 4 3-4 3 4" stroke="#544335" fill="none" stroke-width=".8"/>
+<text x="248" y="236" class="small">Down to hall</text><text class="eyebrow" x="386" y="235">KITCHEN</text>
+<text class="eyebrow" x="124" y="247">NORTH ↑</text>
+</g></svg>

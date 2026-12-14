@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1040" viewBox="0 0 1480 1040">
+<title>Primary suite • Concept 01</title>
+<rect width="1480" height="1040" fill="#fbf8f0"/>
+<style>text{font-family:'Segoe UI',Arial,sans-serif;fill:#3a322e} .c{text-anchor:middle}.dim{font-size:4.3px}.cap{font-size:3.9px;letter-spacing:.45px;font-weight:600}.t{font-size:4.8px;font-weight:600}.note{font-size:4.45px}.w{fill:#fff8ed}.st{stroke:#836b57;stroke-width:.45;fill:none}.wall{stroke:#3f4137;stroke-width:2.8;fill:none;stroke-linecap:square}.fine{stroke:#82725e;stroke-width:.32;fill:none}.b{fill:#773d53}</style>
+<text x="102" y="40" font-size="15" font-weight="600" letter-spacing="3" class="b">PRIMARY SUITE    /    CONCEPT 01</text>
+<text x="100" y="96" font-family="Georgia" style="font:46px Georgia,serif">Bedroom and dressing room</text>
+<text x="1375" y="92" text-anchor="end" font-size="17">NORTH ↑   ·   ORIGINAL FOOTPRINT</text>
+<g transform="translate(104,171) scale(4)">
+<path fill="#eee4d4" d="M0 0H295V112H195V190H0Z"/>
+<path fill="#e7dcc9" d="M195 0H295V112H195Z"/>
+<g class="fine"><path d="M0 -3V-10 M195 -3V-10 M295 -3V-10 M0 -6H295 M-4 0H-11 M-4 190H-11 M-8 0V190"/></g>
+<g class="dim c"><text x="97.5" y="-9">16′3″ bedroom</text><text x="245" y="-9">≈ 8′4″ closet</text><text transform="translate(-11 95) rotate(-90)">15′10″ bedroom</text></g>
+<rect x="5" y="27" width="126" height="86" rx="2" fill="#dbcebb"/>
+<rect x="7" y="29" width="122" height="82" rx="2" class="fine"/>
+<g stroke="#876f52" stroke-width=".43">
+<rect x="30" y="1" width="76" height="80" rx="3" fill="#fffaf0"/>
+<rect x="29" y="1" width="78" height="5" rx="2" fill="#bda68b"/>
+<rect x="33" y="8" width="34" height="14" rx="2" fill="#f1eada"/>
+<rect x="69" y="8" width="34" height="14" rx="2" fill="#f1eada"/>
+<rect x="29" y="25" width="78" height="7" rx="1.2" fill="#e9dfcf"/>
+<rect x="29" y="62" width="78" height="12" rx=".6" fill="#774454"/>
+<rect x="7" y="1" width="19" height="16" rx="1" fill="#aa7a53"/><rect x="110" y="1" width="19" height="16" rx="1" fill="#aa7a53"/>
+<path fill="#898756" d="M195 0H219V25H199Q195 25 195 21Z"/>
+<rect x="195" y="25" width="24" height="48" rx="1.2" fill="#804054"/>
+<rect x="197.5" y="26" width="21" height="46" rx="1" fill="#e3b1a1"/>
+<circle cx="231" cy="49" r="9.5" fill="#959061"/>
+<rect x="219" width="76" height="24" fill="#a67855"/>
+<path d="M247 0V24 M267 0V24M220 22H294" class="st"/>
+<rect x="283" y="24" width="12" height="24" fill="#b68d6c"/>
+<rect x="258" y="88" width="37" height="24" fill="#a67855"/>
+<rect x="0" y="166" width="156" height="24" fill="#a57858"/>
+<rect x="48" y="166" width="60" height="24" fill="#888458"/>
+<path d="M78 166V190" class="st"/>
+<rect x="14" y="151" width="20" height="19" rx="5" fill="#fbf6ed"/><rect x="14" y="151" width="20" height="3.8" rx="1.8" fill="#cebaa6"/><rect x="122" y="151" width="20" height="19" rx="5" fill="#fbf6ed"/><rect x="122" y="151" width="20" height="3.8" rx="1.8" fill="#cebaa6"/>
+</g>
+<g class="wall"><path d="M0 53V0H135 M191 0H295V49 M295 87V112H195V151 M195 189V190H0V160 M0 108V123"/></g>
+<path d="M0 53V108 M0 123V160" stroke="#8ca4a5" stroke-width="1.5"/>
+<path class="st" d="M135 0v28A28 28 0 0 0 163 0A28 28 0 0 0 191 28V0 M195 188.5h-36a36 36 0 0 1 36-36 M295 85h34a34 34 0 0 0-34-34"/>
+<g class="c"><text x="68" y="46" class="t">King bed</text><text x="68" y="53" class="dim">76″ × 80″</text>
+<text x="163" y="36" class="dim">Garden doors</text>
+<text class="w cap" x="207" y="14">LINEN</text>
+<text transform="translate(208 49) rotate(-90)" class="t">48″ vanity</text>
+<text class="w t" x="257" y="13">Open wardrobes</text>
+<text class="dim" transform="translate(290.5 36) rotate(-90)">Shelves</text>
+<text class="w dim" x="276.5" y="101">Hanging</text>
+<text class="t" x="261" y="39">Dressing</text><text class="t" x="261" y="45">room</text><path class="st" d="M219 25V32M283 25V32M219 29H283"/><rect x="238" y="25" width="26" height="8" fill="#e7dcc9"/><text x="251" y="31" class="dim">64″ clear</text><path d="M231 49h-8m3-2-3 2 3 2" stroke="#fff6dd" fill="none" stroke-width=".7"/>
+<text class="dim" x="231" y="63">Stool</text>
+<text class="t" x="313" y="43">Bath</text>
+<text class="w t" x="24" y="182">48″ desk</text><text class="w t" x="78" y="179">60″ drawers</text><text class="w t" x="132" y="182">48″ desk</text>
+<text class="cap" x="78" y="199">SOUTH BUILT-INS   /   13′0″</text>
+<text class="dim" x="130" y="107">Bedroom</text>
+<text class="dim" x="210" y="172">Landing</text>
+</g>
+<path stroke="#783c53" stroke-width=".75" fill="none" stroke-dasharray="2 1.7" d="M184 167Q170 163 170 124V108Q170 92 186 92H230Q243 92 249 80T265 68H303"/>
+<path fill="#783c53" d="M306 68l-5-2.2v4.4Z"/>
+<path class="st" d="M218 73H226M218 112H226M223 73V112m-1-37 1-2 1 2m-2 35 1 2 1-2"/>
+<rect fill="#e7dcc9" x="215" y="88" width="17" height="9"/><text class="t c" x="223" y="94">39″</text>
+<path class="fine" d="M65 80H75M65 166H75M70 80V166"/>
+<rect x="48" y="117" width="44" height="13" fill="#eee4d4"/><text x="70" y="122" class="c t">86″</text><text x="70" y="128" class="c dim">mattress to desks</text>
+<g transform="translate(230 129)"><path d="M0 0H93" stroke="#793e51" stroke-width=".7"/>
+<text class="cap b" y="9">THE OPEN CORNER</text>
+<text class="note" y="18">The seat faces west toward the bed.</text>
+<text class="note" y="25">The mirror sits on the closet side of</text>
+<text class="note" y="32">the cane. The dotted route leads</text>
+<text class="note" y="39">around the screen to the bath.</text>
+<text class="note" y="51">The desk run stops 39″ short of the</text>
+<text class="note" y="58">east wall for the bedroom door.</text></g>
+</g>
+<path d="M100 989H1380" stroke="#c9bdac"/>
+<text x="100" y="1017" font-size="16">Original sketch shown. Keep the 112″ closet depth when widening the galley. Verify the beam, posts, door swings and built-ins on site.</text></svg>

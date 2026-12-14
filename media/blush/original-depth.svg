@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1110" viewBox="0 0 250 185" role="img" aria-label="Primary bathroom with both fixtures on each side, north up">
+<defs>
+<pattern id="wet" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#f4dcd1"/><path d="M4 0H0V4" stroke="#fff6ee" stroke-width=".32" fill="none"/></pattern>
+<pattern id="oak" width="4" height="22" patternUnits="userSpaceOnUse"><rect width="4" height="22" fill="#e7d1b8"/><path d="M4 0H0V22" stroke="#dac3ab" stroke-width=".45" fill="none"/></pattern>
+<pattern id="stone" width="81" height="24" patternUnits="userSpaceOnUse"><rect width="81" height="24" fill="#ba6962"/><path d="M-2 15Q20 -2 40 10T83 4M-2 22Q18 7 39 18T82 10" fill="none" stroke="#d49784" stroke-width="2.5"/></pattern>
+</defs>
+<style>
+text{font-family:'Segoe UI',Arial,sans-serif;fill:#3a2a26;font-size:3px}
+.name{font:6.4px Georgia,serif;fill:#55232c}
+.key{font-weight:600;font-size:2.38px;letter-spacing:.44px;fill:#863c45}
+.measure{text-anchor:middle;paint-order:stroke;stroke:#fff8ee;stroke-width:1.45;stroke-linejoin:round;fill:#712a38;font-size:3.2px;font-weight:bold}
+.dim{fill:none;stroke:#8d3948;stroke-width:.32}
+.line{stroke:#6f5649;stroke-width:.39;fill:none}
+.room{font-size:3.1px;text-anchor:middle;font-weight:600;fill:#743832;letter-spacing:.15px}
+.gold{stroke:#9f7239;stroke-width:.7;stroke-linecap:round;fill:#e3bd77}
+.note{font-size:2.9px}
+</style>
+<rect width="250" height="185" fill="#fffaf3"/>
+<text x="9" y="7.5" class="key">PRIMARY SUITE   /   BATHROOM FIT STUDY</text>
+<text x="9" y="16.4" class="name">Original sketch  ·  3′ rear extension</text>
+<text class="key" x="241" text-anchor="end" y="14">NORTH ↑</text>
+<path d="M9 21H241" stroke="#decdc0" stroke-width=".3"/>
+<g transform="translate(39 35)">
+<path fill="url(#oak)" d="M-30 0H0V112H-30Z"/>
+<rect width="114" height="112" fill="#f9ecdf"/>
+<path d="M-5 50V-5H119V117H-5V86H0V112H114V0H0V50Z" fill="#4d3936"/>
+<g fill="#d4e7e6" stroke="#688484" stroke-width=".4"><path d="M56 0v-5h52V0ZM56-2.5h52M82 0v-5"/><path d="M114 62h5v22h-5ZM116.5 62v22"/></g>
+<rect width="82" height="48" fill="url(#wet)"/>
+<path d="M0 0h82v4H0Z" fill="#e5c1ae"/><rect width="74" height=".6" x="4" y="4.6" rx=".3" fill="#64463a"/>
+<g class="gold" transform="translate(20 0)"><path d="M0 1V18"/><circle cy="18" r="5.3" fill="#fff3dd"/><circle cy="18" r="3.4" stroke-dasharray=".32 1.2" fill="none"/></g><g class="gold" transform="translate(61 0)"><path d="M0 1V18"/><circle cy="18" r="5.3" fill="#fff3dd"/><circle cy="18" r="3.4" stroke-dasharray=".32 1.2" fill="none"/></g>
+<text x="41" y="32" class="room">DOUBLE SHOWER</text><text x="41" y="37" text-anchor="middle">82″ × 48″ zone</text>
+<path d="M30 47.6H82" stroke="#7f9c9b" stroke-width="1.1"/>
+<circle cx="30" cy="47.6" r=".65" fill="#a97a40"/><text x="56" y="53" text-anchor="middle" class="key">52″ FIXED GLASS</text>
+<g transform="translate(0 47.6) rotate(0)"><path d="M0 -1.5v3M30 -1.5v3M0 0H30" class="dim"/><text class="measure" x="15" y="1.05">30″</text></g>
+<rect x="82" width="32" height="60" fill="#e4c5b2" stroke="#947168" stroke-width=".35"/>
+<rect x="85.4" y="3.4" width="25.2" height="53.2" rx="1" fill="#fffaf5" stroke="#977b71" stroke-width=".35"/>
+<circle cx="98" cy="10" r="1" class="gold"/><path class="gold" d="M114 30h-10M114 36h-2"/>
+<g transform="translate(97 33) rotate(-90)"><text class="room">SOAKING TUB</text><text y="4.8" text-anchor="middle">60″ × 32″</text></g>
+<path d="M73 21h13m-3-2 3 2-3 2" class="dim"/>
+<text x="41" y="66" class="room">CLEAR FLOOR</text>
+<text x="41" y="71" text-anchor="middle">From the dressing room</text>
+<path d="M-19 68H16m-3 -2 3 2-3 2" class="line" stroke-dasharray="2 1"/>
+<path d="M-3.5 13h2v37h-2Z" fill="#d5a175"/>
+<path d="M-2.5 50v36" stroke="#ad685d" stroke-width=".38" stroke-dasharray="1.4 1.1"/>
+<g transform="translate(-20 32) rotate(-90)"><text class="room">CLOSET</text><text y="5.3" text-anchor="middle">Pocket door</text></g>
+<g transform="translate(-10 50) rotate(90)"><path d="M0 -1.5v3M36 -1.5v3M0 0H36" class="dim"/><text class="measure" x="18" y="1.05">36″</text></g><g transform="translate(67 48) rotate(90)"><path d="M0 -1.5v3M40 -1.5v3M0 0H40" class="dim"/><text class="measure" x="20" y="1.05">40″</text></g><g transform="translate(98 60) rotate(90)"><path d="M0 -1.5v3M23 -1.5v3M0 0H23" class="dim"/><text class="measure" x="11.5" y="1.05">23″</text></g>
+<g transform="translate(0 88)">
+<rect x="2" y="0" width="80" height="24" fill="url(#stone)" stroke="#733136" stroke-width=".4"/>
+<g transform="translate(22 0)"><rect x="-12" y="1.8" width="24" height="17" fill="#edc0ae" stroke="#84413c" stroke-width=".35"/><path d="M-9 18H9" stroke="#623435" stroke-width=".48"/><path class="gold" d="M0 23V13"/><circle cx="-6" cy="21" r="1" class="gold"/><text class="room" y="10">24″ × 17″</text></g><g transform="translate(62 0)"><rect x="-12" y="1.8" width="24" height="17" fill="#edc0ae" stroke="#84413c" stroke-width=".35"/><path d="M-9 18H9" stroke="#623435" stroke-width=".48"/><path class="gold" d="M0 23V13"/><circle cx="-6" cy="21" r="1" class="gold"/><text class="room" y="10">24″ × 17″</text></g>
+<rect x="82" y="17" width="32" height="7" fill="#dec1b0" stroke="#92634b" stroke-width=".38"/>
+<path d="M90.5 17V2.5a7.5 7.5 0 0 1 15 0V17Z" fill="#fff" stroke="#937664" stroke-width=".4"/><rect x="92" y="-3" width="12" height="18" rx="5.8" fill="#fffaf3" stroke="#bda995" stroke-width=".31"/>
+<text class="room" x="98" y="7">WC</text></g>
+<g transform="translate(0 -9) rotate(0)"><path d="M0 -1.5v3M82 -1.5v3M0 0H82" class="dim"/><text class="measure" x="41" y="1.05">82″</text></g><g transform="translate(82 -9) rotate(0)"><path d="M0 -1.5v3M32 -1.5v3M0 0H32" class="dim"/><text class="measure" x="16" y="1.05">32″</text></g><g transform="translate(124 0) rotate(90)"><path d="M0 -1.5v3M112 -1.5v3M0 0H112" class="dim"/><text class="measure" x="56" y="1.05">112″</text></g>
+<g transform="translate(2 122) rotate(0)"><path d="M0 -1.5v3M80 -1.5v3M0 0H80" class="dim"/><text class="measure" x="40" y="1.05">80″ double vanity</text></g><g transform="translate(82 122) rotate(0)"><path d="M0 -1.5v3M32 -1.5v3M0 0H32" class="dim"/><text class="measure" x="16" y="1.05">32″ bay</text></g>
+</g>
+<g transform="translate(174 33)"><text class="key">INSIDE WALLS  /  APPROX.</text>
+<text class="name" y="9">9′6″ × 9′4″</text>
+<text class="note" y="16">The sketch sets the width. The selected</text>
+<text y="20.6">extension adds 16″ of bathroom depth.</text>
+<text class="key" y="32">NORTH  /  SHARED WET AREA</text>
+<text y="39">Enter the shower on the left. The long</text>
+<text y="43.6">side of the tub is open to the shower.</text>
+<text y="48.2">The back ledge uses 4″ of shower depth.</text>
+<text class="key" y="60">SOUTH  /  TWO RECESSED BASINS</text>
+<text y="67">The vanity is 24″ deep, set 2″ off the</text>
+<text y="71.6">west wall. The toilet centerline sits 16″</text>
+<text y="76.2">from the vanity and the east wall.</text>
+<text class="key" y="88">CLEARANCES  /  CLOSED FIXTURES</text>
+<text y="95">40″ between the screen and the vanity.</text>
+<text y="99.6">23″ from the tub to the toilet front,</text>
+<text y="104.2">assuming a 29″ total toilet projection.</text>
+<text class="key" y="116">VERIFY BEFORE BUILDING</text>
+<text y="123">Check finished dimensions, tub deck,</text>
+<text y="127.6">wall carrier, glass and vanity supports,</text>
+<text y="132.2">door pocket, window heights, drainage</text>
+<text y="136.8">and waterproofing with the design team.</text></g>
+</svg>
