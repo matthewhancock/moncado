@@ -129,18 +129,26 @@ function drawing(i){
 function video(id){
   remember();
   const {name,chapters=[]}=records[id];
-  const file=id+'/walk.mp4';
+  const file=id+'/walk.mp4'+(id==='kitchen'||id==='suite'?'?v=3':'');
   show('video',name+' · Walkthrough',`<video class="movie" controls autoplay muted playsinline src="media/${file}" aria-label="${name} walkthrough"></video>`+(chapters.length?`<div class="chips">${chapters.map(([t,title])=>`<button data-time="${t}">${title}</button>`).join('')}</div>`:''),link(file,'Download video',true),!!origin,true);
   const v=pane.querySelector('video');
+  const buttons=[...pane.querySelectorAll('[data-time]')];
+  let active;
   v.ontimeupdate=()=>{
-    const buttons=[...pane.querySelectorAll('[data-time]')];
     const current=buttons.filter(b=>Number(b.dataset.time)<=v.currentTime).pop();
+    if(!current || current===active)return;
+    active=current;
     buttons.forEach(b=>b===current?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));
+    const strip=current.parentElement;
+    const item=current.getBoundingClientRect(), bounds=strip.getBoundingClientRect();
+    if(item.left<bounds.left || item.right>bounds.right){
+      strip.scrollLeft+=item.left-bounds.left-(bounds.width-item.width)/2;
+    }
   };
 }
 function tour(id){
   remember();
-  const path=id+'/tour.html',name=records[id].name;
+  const path=id+'/tour.html'+(id==='suite'?'?v=3':''),name=records[id].name;
   show('tour',name+' · 3D',`<iframe title="Explore ${name} in 3D" allowfullscreen src="media/${path}"></iframe>`,link(path,'Full page'),!!origin,true);
 }
 function step(n){

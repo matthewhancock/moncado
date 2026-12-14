@@ -7,10 +7,10 @@ const items = (folder, text) => text.trim().split('\n').map(row => {
 
 const rooms = {
   kitchen: {
-    name:'Kitchen & galley', palette:'Walnut & green', duration:'1:13',
+    name:'Kitchen & galley', palette:'Walnut & green', duration:'1:47',
     heading:'From the kitchen to the landing',
     text:'Green stone runs from the island to the window wall. Across the room, a tea cabinet sits beside the ovens. The arch opens onto the indigo dining room, while the galley leads to the stairs and the laundry.',
-    detail:'The raised laundry pair has pull-out basket shelves. A full-height cabinet separates the folding counter from the dog wash. The 22″ opening covers half the basin width, leaving the other half high to catch spray.',
+    detail:'The kitchen walkthrough shows the wider galley with about 48″ clear when everything is closed. The raised laundry pair has pull-out basket shelves. A full-height cabinet separates the folding counter from the dog wash. The 22″ opening covers half the basin width, leaving the other half high to catch spray.',
     specs:[['Induction','36″'],['Island','48″ × 72″'],['Ceiling','9′']],
     views:items('kitchen',`
       01-kitchen|Kitchen
@@ -39,16 +39,17 @@ const rooms = {
       15-galley|Full galley
       16-stair-detail|Stairs to the second floor
       17-wash-detail|Dog wash and splash wall`),
+    chapters:[[0,'Dining room'],[7,'Kitchen'],[17,'Ovens'],[23,'Cooktop'],[31,'Sinks'],[38,'Pantry'],[45,'Island'],[65,'Galley'],[71,'Dog wash'],[78,'Dutch door'],[88,'Laundry'],[101,'Landing']],
     plans:[
       ['Kitchen plan & elevations','kitchen/elevations.html','Switch between the plan and four walls to try cabinet widths and opening directions. This early study includes a pull-out spice rack. The later model uses a hinged cupboard.'],
       ['Galley & landing','kitchen/galley-plan.svg','This wider option leaves about 48″ between closed pulls and 33″ with a basket shelf out. The suite plan uses the more compact 42″ option.']
     ]
   },
   suite: {
-    name:'Primary suite', palette:'Red limewash & cane', duration:'1:17', tour:true,
+    name:'Primary suite', palette:'Red limewash & cane', duration:'1:30', tour:true,
     heading:'Behind the woven screen',
     text:'A purpleheart frame holds the cane screen between the bed and the dressing room. On the closet side, a rose stone makeup counter faces the corner wardrobe. Two desks flank the dresser on the south wall.',
-    detail:'The 5′6″ extension study leaves a 40″ dressing aisle and about 42″ through the galley with the cabinets shut. The bathroom shown at the end of this tour predates the wet room. See the wet room for the current layout.',
+    detail:'The 5′6″ extension study leaves a 40″ dressing aisle and about 42″ through the galley with the cabinets shut. Follow the dressing aisle into the wet room to see the double vanity, west bench and soaking tub.',
     specs:[['Rear extension','5′6″'],['Dressing aisle','40″'],['Galley','≈ 42″']],
     views:items('suite',`
       02-cane-and-walnut|Cane screen
@@ -68,7 +69,7 @@ const rooms = {
       06-makeup-station|Arched mirror
       07-dressing-room|Closet return
       08-from-the-bath|View from the bath`),
-    chapters:[[0,'Landing'],[8,'Bedroom'],[18,'Wardrobe'],[27,'Desks'],[38,'Dressing aisle'],[53,'Makeup station'],[68,'Bathroom'],[75,'Looking back']],
+    chapters:[[0,'Entry'],[6,'Bedroom'],[17,'Wardrobe'],[25,'Desks'],[36,'Dressing aisle'],[51,'Makeup station'],[64,'Bathroom'],[70,'Shower arch'],[79,'Tub'],[85,'Double vanity']],
     plans:[
       ['Suite overhead','bedroom/measured-overhead.webp','The corner wardrobe turns 5′ into the bedroom. This model shows an earlier bath layout. Use the wet room plan for the current bath.'],
       ['Wardrobe & stair landing','suite/corner-and-landing.svg','The return ends 6″ before the 34″ bedroom opening. The shallow cabinets start 64″ from the bedroom wall to leave space at the stairs.']
