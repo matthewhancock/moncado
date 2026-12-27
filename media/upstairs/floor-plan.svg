@@ -1,0 +1,381 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1653" height="1914" viewBox="1.5 -103.2 972.1 1126.0" role="img" aria-label="Second floor plan">
+<style>text{font-family:'Helvetica Neue',Arial,sans-serif}.k{font-size:11.5px;font-weight:600;letter-spacing:1.9px;fill:#8d4930}.h{font-family:Georgia,'Times New Roman',serif;font-size:31px;letter-spacing:-.6px;fill:#302d26}
+.c0{fill:rgba(141, 106, 67, 0.133);stroke:rgb(141, 106, 67);stroke-width:1.3px}
+.c1{fill:rgb(241, 241, 238)}
+.c2{fill:rgb(29, 33, 25)}
+.c3{fill:none;stroke:rgb(43, 111, 158);stroke-width:3px}
+.c4{fill:rgb(255, 255, 255)}
+.c5{fill:none;stroke:rgb(29, 33, 25);stroke-width:1.6px;stroke-dasharray:6px, 4px}
+.c6{fill:rgb(108, 114, 102);opacity:0.55}
+.c7{fill:none;stroke:rgb(108, 114, 102)}
+.c8{fill:rgb(241, 241, 238);stroke:rgb(29, 33, 25);stroke-width:1.1px}
+.c9{fill:none;stroke:rgb(178, 64, 47);stroke-width:2.4px;marker-end:url(#ar)}
+.c10{fill:none;stroke:rgb(178, 64, 47);stroke-width:2.2px;stroke-dasharray:6px, 4px}
+.c11{fill:rgb(255, 255, 255);stroke:rgb(178, 64, 47);stroke-width:1.6px;stroke-dasharray:4px, 3px}
+.c12{fill:rgb(29, 33, 25);stroke:rgb(255, 255, 255);stroke-width:3px;stroke-linejoin:round;paint-order:stroke;font-size:15px;font-weight:650}
+.c13{fill:rgb(29, 33, 25);stroke:rgb(255, 255, 255);stroke-width:3px;stroke-linejoin:round;paint-order:stroke;font-size:13px;font-weight:400}
+.c14{fill:none;stroke:rgb(108, 114, 102);stroke-width:1.1px}
+.c15{fill:rgb(108, 114, 102)}</style>
+<rect x="1.5" y="-103.2" width="972.1" height="1126.0" fill="#fff"/>
+<text class="k" x="35.5" y="-67.2">OPTIONAL SECOND PHASE</text><text class="h" x="35.5" y="-30.2">Second floor</text>
+<path d="M35.5 -11.2h904.1" stroke="#dcd9cf" fill="none"/>
+<defs>
+<marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+<path d="M0 0L8 4L0 8Z" fill="context-stroke">
+</path>
+</marker>
+</defs>
+<rect class="c0" x="93.3" y="818.9" width="496.6" height="76.3" rx="0">
+</rect>
+<path class="c1" d="M128.6 900.7 L733.1 900.7 L733.1 958.4 L128.6 958.4Z">
+</path>
+<path class="c1" d="M733.1 869.1 L919.1 869.1 L919.1 958.4 L733.1 958.4Z">
+</path>
+<rect class="c1" x="919.1" y="631.0" width="20.5" height="238.1" rx="0">
+</rect>
+<rect class="c1" x="589.9" y="869.1" width="143.2" height="31.6" rx="0">
+</rect>
+<rect class="c2" x="84.0" y="73.0" width="13.0" height="9.3" rx="0">
+</rect>
+<path class="c3" d="M97.0 77.7 L160.3 77.7">
+</path>
+<rect class="c2" x="160.3" y="73.0" width="163.7" height="9.3" rx="0">
+</rect>
+<path class="c3" d="M323.9 77.7 L387.2 77.7">
+</path>
+<rect class="c2" x="387.2" y="73.0" width="84.6" height="9.3" rx="0">
+</rect>
+<path class="c3" d="M471.8 77.7 L531.3 77.7">
+</path>
+<rect class="c2" x="531.3" y="73.0" width="84.6" height="9.3" rx="0">
+</rect>
+<path class="c3" d="M616.0 77.7 L679.2 77.7">
+</path>
+<rect class="c2" x="679.2" y="73.0" width="163.7" height="9.3" rx="0">
+</rect>
+<path class="c3" d="M842.9 77.7 L906.1 77.7">
+</path>
+<rect class="c2" x="906.1" y="73.0" width="13.0" height="9.3" rx="0">
+</rect>
+<rect class="c2" x="84.0" y="73.0" width="9.3" height="163.7" rx="0">
+</rect>
+<path class="c3" d="M88.7 236.7 L88.7 303.7">
+</path>
+<rect class="c2" x="84.0" y="303.7" width="9.3" height="156.2" rx="0">
+</rect>
+<path class="c3" d="M88.7 459.9 L88.7 504.6">
+</path>
+<rect class="c2" x="84.0" y="504.6" width="9.3" height="396.2" rx="0">
+</rect>
+<rect class="c2" x="909.8" y="73.0" width="9.3" height="74.4" rx="0">
+</rect>
+<path class="c3" d="M914.5 147.4 L914.5 255.3">
+</path>
+<rect class="c2" x="909.8" y="255.3" width="9.3" height="256.7" rx="0">
+</rect>
+<path class="c3" d="M914.5 512.0 L914.5 605.0">
+</path>
+<rect class="c2" x="909.8" y="605.0" width="9.3" height="74.4" rx="0">
+</rect>
+<path class="c3" d="M914.5 679.4 L914.5 772.4">
+</path>
+<rect class="c2" x="909.8" y="772.4" width="9.3" height="96.7" rx="0">
+</rect>
+<rect class="c2" x="84.0" y="809.6" width="386.9" height="9.3" rx="0">
+</rect>
+<path class="c3" d="M470.9 814.2 L530.4 814.2">
+</path>
+<rect class="c2" x="530.4" y="809.6" width="68.8" height="9.3" rx="0">
+</rect>
+<rect class="c4" x="270.0" y="809.6" width="111.6" height="9.3" rx="0">
+</rect>
+<rect class="c2" x="589.9" y="809.6" width="9.3" height="59.5" rx="0">
+</rect>
+<rect class="c2" x="589.9" y="859.8" width="52.1" height="9.3" rx="0">
+</rect>
+<path class="c3" d="M642.0 864.5 L716.4 864.5">
+</path>
+<rect class="c2" x="716.4" y="859.8" width="74.4" height="9.3" rx="0">
+</rect>
+<path class="c3" d="M790.8 864.5 L865.2 864.5">
+</path>
+<rect class="c2" x="865.2" y="859.8" width="53.9" height="9.3" rx="0">
+</rect>
+<circle class="c2" cx="100.7" cy="871.9" r="5">
+</circle>
+<circle class="c2" cx="260.7" cy="871.9" r="5">
+</circle>
+<circle class="c2" cx="413.2" cy="871.9" r="5">
+</circle>
+<circle class="c2" cx="573.2" cy="871.9" r="5">
+</circle>
+<path class="c5" d="M93.3 880.3 L589.9 880.3">
+</path>
+<rect class="c2" x="420.7" y="80.5" width="9.1" height="273.6" rx="0">
+</rect>
+<rect class="c2" x="420.7" y="344.9" width="64.9" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="547.1" y="344.9" width="85.6" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="602.8" y="80.5" width="9.1" height="264.4" rx="0">
+</rect>
+<rect class="c2" x="429.9" y="259.3" width="55.7" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="547.1" y="259.3" width="55.7" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="476.5" y="268.4" width="9.1" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="476.5" y="333.3" width="9.1" height="11.6" rx="0">
+</rect>
+<rect class="c2" x="547.1" y="268.4" width="9.1" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="547.1" y="333.3" width="9.1" height="11.6" rx="0">
+</rect>
+<rect class="c2" x="84.0" y="433.9" width="370.0" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="454.0" y="354.1" width="9.1" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="454.0" y="422.3" width="9.1" height="312.6" rx="0">
+</rect>
+<rect class="c2" x="454.0" y="794.8" width="9.1" height="15.0" rx="0">
+</rect>
+<rect class="c2" x="623.6" y="354.1" width="9.1" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="623.6" y="422.3" width="9.1" height="20.8" rx="0">
+</rect>
+<rect class="c2" x="632.8" y="433.9" width="272.7" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="288.5" y="443.0" width="9.1" height="126.4" rx="0">
+</rect>
+<rect class="c2" x="91.5" y="569.4" width="85.6" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="236.2" y="569.4" width="108.1" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="404.1" y="569.4" width="49.9" height="9.1" rx="0">
+</rect>
+<rect class="c2" x="536.3" y="802.2" width="9.1" height="7.5" rx="0">
+</rect>
+<rect class="c6" x="463.2" y="433.9" width="73.2" height="9.1" rx="0">
+</rect>
+<rect class="c6" x="536.3" y="443.0" width="9.1" height="291.8" rx="0">
+</rect>
+<path class="c7" d="M485.6 259.3 L485.6 197.8 A61.5 61.5 0 0 1 547.1 259.3">
+</path>
+<path class="c7" d="M454.0 422.3 L395.0 422.3 A59.0 59.0 0 0 1 454.0 363.2">
+</path>
+<path class="c7" d="M632.8 422.3 L691.8 422.3 A59.0 59.0 0 0 0 632.8 363.2">
+</path>
+<path class="c7" d="M236.2 569.4 L236.2 510.4 A59.0 59.0 0 0 0 177.1 569.4">
+</path>
+<path class="c7" d="M344.3 569.4 L344.3 510.4 A59.9 59.9 0 0 1 404.1 569.4">
+</path>
+<path class="c7" d="M454.0 794.8 L395.0 794.8 A59.9 59.9 0 0 1 454.0 734.9">
+</path>
+<path class="c7" d="M270.0 809.6 L270.0 753.8 A55.8 55.8 0 0 1 325.8 809.6">
+</path>
+<path class="c7" d="M381.6 809.6 L381.6 753.8 A55.8 55.8 0 0 0 325.8 809.6">
+</path>
+<rect class="c8" x="170.5" y="82.3" width="143.2" height="150.7" rx="4">
+</rect>
+<rect class="c8" x="131.4" y="82.3" width="35.3" height="35.3" rx="0">
+</rect>
+<rect class="c8" x="317.4" y="82.3" width="35.3" height="35.3" rx="0">
+</rect>
+<rect class="c8" x="688.5" y="80.5" width="141.4" height="148.8" rx="4">
+</rect>
+<rect class="c8" x="647.7" y="80.5" width="37.4" height="33.3" rx="0">
+</rect>
+<rect class="c8" x="833.2" y="80.5" width="37.4" height="33.3" rx="0">
+</rect>
+<rect class="c8" x="91.5" y="325.8" width="44.9" height="108.1" rx="0">
+</rect>
+<rect class="c8" x="359.2" y="289.2" width="52.4" height="51.6" rx="6">
+</rect>
+<rect class="c8" x="612.0" y="166.2" width="40.7" height="111.4" rx="0">
+</rect>
+<rect class="c8" x="835.6" y="274.3" width="51.6" height="51.6" rx="6">
+</rect>
+<rect class="c8" x="714.3" y="389.0" width="191.2" height="44.9" rx="0">
+</rect>
+<rect class="c8" x="429.9" y="80.5" width="111.4" height="59.9" rx="0">
+</rect>
+<rect class="c8" x="434.9" y="85.5" width="101.4" height="49.1" rx="12">
+</rect>
+<rect class="c8" x="429.9" y="143.7" width="40.7" height="115.6" rx="0">
+</rect>
+<circle class="c8" cx="450.7" cy="175.3" r="11.2">
+</circle>
+<circle class="c8" cx="450.7" cy="227.7" r="11.2">
+</circle>
+<rect class="c8" x="588.7" y="157.0" width="14.1" height="48.2" rx="0">
+</rect>
+<ellipse class="c8" cx="571.2" cy="181.1" rx="18.6" ry="14.0">
+</ellipse>
+<rect class="c8" x="429.9" y="268.4" width="46.6" height="76.5" rx="0">
+</rect>
+<rect class="c8" x="556.3" y="268.4" width="46.6" height="76.5" rx="0">
+</rect>
+<rect class="c8" x="91.5" y="443.0" width="111.4" height="59.0" rx="0">
+</rect>
+<rect class="c8" x="96.5" y="448.9" width="101.4" height="48.2" rx="12">
+</rect>
+<rect class="c8" x="247.8" y="455.5" width="40.7" height="104.8" rx="0">
+</rect>
+<circle class="c8" cx="268.6" cy="507.9" r="11.2">
+</circle>
+<rect class="c8" x="91.5" y="515.4" width="14.1" height="48.2" rx="0">
+</rect>
+<ellipse class="c8" cx="123.1" cy="539.5" rx="18.6" ry="14.0">
+</ellipse>
+<rect class="c8" x="297.7" y="443.0" width="44.9" height="126.4" rx="0">
+</rect>
+<rect class="c8" x="409.1" y="443.0" width="44.9" height="126.4" rx="0">
+</rect>
+<rect class="c8" x="91.5" y="627.6" width="148.8" height="140.5" rx="4">
+</rect>
+<rect class="c8" x="91.5" y="586.1" width="37.4" height="34.1" rx="0">
+</rect>
+<rect class="c8" x="91.5" y="772.3" width="37.4" height="33.3" rx="0">
+</rect>
+<rect class="c8" x="716.7" y="447.2" width="177.9" height="33.3" rx="0">
+</rect>
+<rect class="c8" x="641.9" y="697.5" width="178.8" height="74.8" rx="8">
+</rect>
+<ellipse class="c8" cx="731.7" cy="634.3" rx="55.8" ry="29.8">
+</ellipse>
+<path class="c7" d="M463.2 515.7 L536.3 515.7">
+</path>
+<path class="c7" d="M463.2 535.2 L536.3 535.2">
+</path>
+<path class="c7" d="M463.2 554.8 L536.3 554.8">
+</path>
+<path class="c7" d="M463.2 574.3 L536.3 574.3">
+</path>
+<path class="c7" d="M463.2 593.8 L536.3 593.8">
+</path>
+<path class="c7" d="M463.2 613.4 L536.3 613.4">
+</path>
+<path class="c7" d="M463.2 632.9 L536.3 632.9">
+</path>
+<path class="c7" d="M463.2 652.4 L536.3 652.4">
+</path>
+<path class="c7" d="M463.2 672.0 L536.3 672.0">
+</path>
+<path class="c7" d="M463.2 691.5 L536.3 691.5">
+</path>
+<path class="c7" d="M463.2 711.0 L536.3 711.0">
+</path>
+<path class="c7" d="M463.2 730.6 L536.3 730.6">
+</path>
+<path class="c5" d="M463.2 443.2 L536.3 515.7">
+</path>
+<path class="c5" d="M536.3 443.2 L463.2 515.7">
+</path>
+<path class="c9" d="M499.7 720.3 L499.7 523.2">
+</path>
+<path class="c10" d="M454.1 818.9 L454.1 869.1 L589.9 869.1">
+</path>
+<rect class="c11" x="463.4" y="443.2" width="72.5" height="72.5" rx="0">
+</rect>
+<text class="c12" x="269.4" y="352.2" text-anchor="middle">
+<tspan x="269.4" dy="0">Bedroom 2</tspan>
+</text>
+<text class="c12" x="523.8" y="187.0" text-anchor="middle">
+<tspan x="523.8" dy="0">Bath 2</tspan>
+</text>
+<text class="c12" x="752.5" y="288.2" text-anchor="middle">
+<tspan x="752.5" dy="0">Bedroom 4</tspan>
+</text>
+<text class="c12" x="574.6" y="404.6" text-anchor="middle">
+<tspan x="574.6" dy="0">Hall</tspan>
+</text>
+<text class="c12" x="725.9" y="529.4" text-anchor="middle">
+<tspan x="725.9" dy="0">Family room</tspan>
+</text>
+<text class="c12" x="170.5" y="544.7" text-anchor="middle">
+<tspan x="170.5" dy="0">Bath 3</tspan>
+</text>
+<text class="c12" x="375.8" y="509.4" text-anchor="middle">
+<tspan x="375.8" dy="0">Walk-in</tspan>
+</text>
+<text class="c12" x="345.1" y="641.6" text-anchor="middle">
+<tspan x="345.1" dy="0">Bedroom 3</tspan>
+</text>
+<text class="c12" x="499.7" y="781.3" text-anchor="middle">
+<tspan x="499.7" dy="0">Landing</tspan>
+</text>
+<text class="c12" x="307.2" y="858.2" text-anchor="middle">
+<tspan x="307.2" dy="0">Covered front balcony</tspan>
+</text>
+<text class="c13" x="242.1" y="177.5" text-anchor="middle">
+<tspan x="242.1" dy="0">King</tspan>
+</text>
+<text class="c13" x="759.2" y="178.5" text-anchor="middle">
+<tspan x="759.2" dy="0">King</tspan>
+</text>
+<text class="c13" x="170.5" y="704.0" text-anchor="middle">
+<tspan x="170.5" dy="0">King</tspan>
+</text>
+<text class="c13" x="731.7" y="740.6" text-anchor="middle">
+<tspan x="731.7" dy="0">Sofa</tspan>
+</text>
+<text class="c13" x="809.9" y="417.1" text-anchor="middle">
+<tspan x="809.9" dy="0">Closet</tspan>
+</text>
+<text class="c13" x="805.7" y="467.8" text-anchor="middle">
+<tspan x="805.7" dy="0">Media</tspan>
+</text>
+<text class="c13" x="453.2" y="313.2" text-anchor="middle">
+<tspan x="453.2" dy="0">Linen</tspan>
+</text>
+<text class="c13" x="579.6" y="313.2" text-anchor="middle">
+<tspan x="579.6" dy="0">Linen</tspan>
+</text>
+<text class="c13" x="431.8" y="940.1" text-anchor="middle">
+<tspan x="431.8" dy="0">Existing tile roof</tspan>
+</text>
+<text class="c13" x="519.7" y="658.2" text-anchor="middle">
+<tspan x="519.7" dy="0">Down</tspan>
+</text>
+<path class="c14" d="M84.0 43.3 L919.1 43.3">
+</path>
+<path class="c14" d="M80.5 46.8 L87.5 39.8">
+</path>
+<path class="c14" d="M915.6 46.8 L922.6 39.8">
+</path>
+<text class="c13" x="501.6" y="37.3" text-anchor="middle">
+<tspan x="501.6" dy="0">37′5″</tspan>
+</text>
+<path class="c14" d="M58.0 73.0 L58.0 140.0">
+</path>
+<path class="c14" d="M54.5 76.5 L61.5 69.5">
+</path>
+<path class="c14" d="M54.5 143.5 L61.5 136.5">
+</path>
+<text class="c13" text-anchor="middle" transform="translate(52.0 106.5) rotate(-90)">3′</text>
+<path class="c14" d="M58.0 140.0 L58.0 818.9">
+</path>
+<path class="c14" d="M54.5 143.5 L61.5 136.5">
+</path>
+<path class="c14" d="M54.5 822.4 L61.5 815.4">
+</path>
+<text class="c13" text-anchor="middle" transform="translate(52.0 479.5) rotate(-90)">30′5″</text>
+<path class="c14" d="M58.0 818.9 L58.0 900.7">
+</path>
+<path class="c14" d="M54.5 822.4 L61.5 815.4">
+</path>
+<path class="c14" d="M54.5 904.2 L61.5 897.2">
+</path>
+<text class="c13" text-anchor="middle" transform="translate(52.0 859.8) rotate(-90)">3′8″</text>
+<text class="c13" x="499.7" y="474.8" text-anchor="middle">
+<tspan x="499.7" dy="0">Sky-</tspan>
+<tspan x="499.7" dy="15">light</tspan>
+</text>
+<path class="c7" d="M523.0 869.1 L523.0 980.7">
+</path>
+<circle class="c15" cx="523.0" cy="869.1" r="2.2">
+</circle>
+<text class="c13" x="523.0" y="984.7" text-anchor="middle">
+<tspan x="523.0" dy="0">This wall moves out to give the stair room</tspan>
+</text>
+</svg>

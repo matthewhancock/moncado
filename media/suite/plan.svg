@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1704" height="1207" viewBox="-30.2 -122.0 1002.5 710.3" role="img" aria-label="Primary suite plan">
+<style>text{font-family:'Helvetica Neue',Arial,sans-serif}.k{font-size:11.5px;font-weight:600;letter-spacing:1.9px;fill:#8d4930}.h{font-family:Georgia,'Times New Roman',serif;font-size:31px;letter-spacing:-.6px;fill:#302d26}
+.c0{fill:rgba(77, 122, 58, 0.133)}
+.c1{fill:rgb(29, 33, 25)}
+.c2{fill:none;stroke:rgb(43, 111, 158);stroke-width:3px}
+.c3{fill:none;stroke:rgb(108, 114, 102);stroke-width:2px;stroke-dasharray:4px, 3px}
+.c4{fill:rgb(241, 241, 238);stroke:rgb(29, 33, 25);stroke-width:1.1px}
+.c5{fill:none;stroke:rgb(108, 114, 102)}
+.c6{fill:none;stroke:rgb(178, 64, 47);stroke-width:1.6px;stroke-dasharray:7px, 4px}
+.c7{fill:rgb(29, 33, 25);stroke:rgb(255, 255, 255);stroke-width:3px;stroke-linejoin:round;paint-order:stroke;font-size:14px;font-weight:400}
+.c8{fill:rgb(29, 33, 25);stroke:rgb(255, 255, 255);stroke-width:3px;stroke-linejoin:round;paint-order:stroke;font-size:15px;font-weight:650}
+.c9{fill:rgb(29, 33, 25);stroke:rgb(255, 255, 255);stroke-width:3px;stroke-linejoin:round;paint-order:stroke;font-size:13px;font-weight:400}
+.c10{fill:none;stroke:rgb(108, 114, 102);stroke-width:1.1px}</style>
+<rect x="-30.2" y="-122.0" width="1002.5" height="710.3" fill="#fff"/>
+<text class="k" x="3.8" y="-86.0">5′6″ REAR ADDITION</text><text class="h" x="3.8" y="-49.0">Primary suite</text>
+<path d="M3.8 -30.0h934.5" stroke="#dcd9cf" fill="none"/>
+<defs>
+<marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+<path d="M0 0L8 4L0 8Z" fill="context-stroke">
+</path>
+</marker>
+</defs>
+<rect class="c0" x="46" y="62" width="848" height="142" rx="0">
+</rect>
+<rect class="c1" x="46" y="62" width="274" height="10" rx="0">
+</rect>
+<rect class="c1" x="440" y="62" width="252" height="10" rx="0">
+</rect>
+<rect class="c1" x="796" y="62" width="98" height="10" rx="0">
+</rect>
+<rect class="c1" x="46" y="72" width="10" height="166" rx="0">
+</rect>
+<rect class="c1" x="46" y="314" width="10" height="80" rx="0">
+</rect>
+<rect class="c1" x="46" y="470" width="10" height="42" rx="0">
+</rect>
+<rect class="c1" x="884" y="72" width="10" height="164" rx="0">
+</rect>
+<rect class="c1" x="884" y="280" width="10" height="160" rx="0">
+</rect>
+<rect class="c1" x="884" y="500" width="10" height="12" rx="0">
+</rect>
+<path class="c2" d="M51.0 238 L51.0 314">
+</path>
+<path class="c2" d="M51.0 394 L51.0 470">
+</path>
+<path class="c2" d="M692 67.0 L796 67.0">
+</path>
+<path class="c2" d="M889.0 236 L889.0 280">
+</path>
+<rect class="c1" x="46" y="512" width="412" height="10" rx="0">
+</rect>
+<rect class="c1" x="536" y="512" width="358" height="10" rx="0">
+</rect>
+<rect class="c1" x="456" y="328" width="428" height="10" rx="0">
+</rect>
+<rect class="c1" x="446" y="328" width="10" height="80" rx="0">
+</rect>
+<rect class="c1" x="446" y="476" width="10" height="36" rx="0">
+</rect>
+<rect class="c1" x="646" y="72" width="10" height="130" rx="0">
+</rect>
+<rect class="c1" x="646" y="274" width="10" height="54" rx="0">
+</rect>
+<rect class="c1" x="656" y="192" width="36" height="10" rx="0">
+</rect>
+<rect class="c1" x="796" y="192" width="88" height="10" rx="0">
+</rect>
+<path class="c3" d="M651.0 134 L651.0 198">
+</path>
+<rect class="c4" x="110" y="72" width="168" height="174" rx="4">
+</rect>
+<rect class="c4" x="118" y="82" width="72" height="34" rx="4">
+</rect>
+<rect class="c4" x="198" y="82" width="72" height="34" rx="4">
+</rect>
+<rect class="c4" x="68" y="72" width="36" height="32" rx="0">
+</rect>
+<rect class="c4" x="284" y="72" width="36" height="32" rx="0">
+</rect>
+<rect class="c4" x="56" y="464" width="100" height="48" rx="0">
+</rect>
+<rect class="c4" x="156" y="468" width="110" height="44" rx="0">
+</rect>
+<rect class="c4" x="266" y="464" width="100" height="48" rx="0">
+</rect>
+<rect class="c4" x="370" y="476" width="76" height="36" rx="0">
+</rect>
+<rect class="c4" x="88" y="420" width="36" height="36" rx="5">
+</rect>
+<rect class="c4" x="298" y="420" width="36" height="36" rx="5">
+</rect>
+<rect class="c4" x="446" y="280" width="200" height="48" rx="0">
+</rect>
+<path class="c5" d="M458 286 L458 322">
+</path>
+<path class="c5" d="M472 286 L472 322">
+</path>
+<path class="c5" d="M486 286 L486 322">
+</path>
+<path class="c5" d="M500 286 L500 322">
+</path>
+<path class="c5" d="M514 286 L514 322">
+</path>
+<path class="c5" d="M528 286 L528 322">
+</path>
+<path class="c5" d="M542 286 L542 322">
+</path>
+<path class="c5" d="M556 286 L556 322">
+</path>
+<path class="c5" d="M570 286 L570 322">
+</path>
+<path class="c5" d="M584 286 L584 322">
+</path>
+<path class="c5" d="M598 286 L598 322">
+</path>
+<path class="c5" d="M612 286 L612 322">
+</path>
+<path class="c5" d="M626 286 L626 322">
+</path>
+<rect class="c4" x="398" y="280" width="48" height="120" rx="0">
+</rect>
+<path class="c5" d="M398 352 L446 352">
+</path>
+<rect class="c4" x="446" y="72" width="48" height="46" rx="0">
+</rect>
+<rect class="c4" x="446" y="118" width="48" height="80" rx="0">
+</rect>
+<rect class="c4" x="552" y="72" width="94" height="46" rx="0">
+</rect>
+<rect class="c4" x="622" y="124" width="24" height="40" rx="0">
+</rect>
+<circle class="c4" cx="522" cy="158" r="20">
+</circle>
+<rect class="c4" x="656" y="72" width="228" height="12" rx="0">
+</rect>
+<rect class="c4" x="656" y="84" width="32" height="108" rx="0">
+</rect>
+<rect class="c4" x="820" y="84" width="64" height="108" rx="0">
+</rect>
+<rect class="c4" x="826" y="90" width="52" height="96" rx="10">
+</rect>
+<circle class="c4" cx="718" cy="132" r="10">
+</circle>
+<circle class="c4" cx="770" cy="132" r="10">
+</circle>
+<rect class="c4" x="660" y="280" width="156" height="48" rx="0">
+</rect>
+<rect class="c4" x="676" y="288" width="48" height="32" rx="3">
+</rect>
+<rect class="c4" x="748" y="288" width="48" height="32" rx="3">
+</rect>
+<rect class="c4" x="824" y="316" width="60" height="12" rx="0">
+</rect>
+<ellipse class="c4" cx="852" cy="288" rx="16" ry="20">
+</ellipse>
+<rect class="c4" x="458" y="338" width="116" height="60" rx="0">
+</rect>
+<rect class="c4" x="574" y="338" width="54" height="60" rx="0">
+</rect>
+<rect class="c4" x="628" y="338" width="54" height="60" rx="0">
+</rect>
+<rect class="c4" x="682" y="338" width="68" height="60" rx="0">
+</rect>
+<rect class="c4" x="750" y="338" width="38" height="60" rx="0">
+</rect>
+<rect class="c4" x="788" y="338" width="96" height="60" rx="0">
+</rect>
+<circle class="c4" cx="601.0" cy="368" r="20">
+</circle>
+<circle class="c4" cx="655.0" cy="368" r="20">
+</circle>
+<rect class="c4" x="796" y="346" width="80" height="44" rx="8">
+</rect>
+<rect class="c4" x="584" y="488" width="196" height="24" rx="0">
+</rect>
+<path class="c6" d="M46 199.0 L894 199.0">
+</path>
+<path class="c5" d="M320 62 L320 2 A60.0 60.0 0 0 1 380 62">
+</path>
+<path class="c5" d="M440 62 L440 2 A60.0 60.0 0 0 0 380 62">
+</path>
+<path class="c5" d="M884 440 L824 440 A60.0 60.0 0 0 0 884 500">
+</path>
+<path class="c5" d="M446 408 L378 408 A68.0 68.0 0 0 0 446 476">
+</path>
+<text class="c7" x="194" y="192" text-anchor="middle">
+<tspan x="194" dy="0">King bed</tspan>
+</text>
+<text class="c8" x="356" y="284" text-anchor="middle">
+<tspan x="356" dy="0">Bedroom</tspan>
+</text>
+<text class="c9" x="106" y="494" text-anchor="middle">
+<tspan x="106" dy="0">Desk</tspan>
+</text>
+<text class="c9" x="211.0" y="494" text-anchor="middle">
+<tspan x="211.0" dy="0">Dresser</tspan>
+</text>
+<text class="c9" x="316" y="494" text-anchor="middle">
+<tspan x="316" dy="0">Desk</tspan>
+</text>
+<text class="c8" x="552" y="243.0" text-anchor="middle">
+<tspan x="552" dy="0">Dressing</tspan>
+</text>
+<text class="c9" x="546" y="308" text-anchor="middle">
+<tspan x="546" dy="0">Wardrobe</tspan>
+</text>
+<text class="c9" x="470" y="160" text-anchor="middle">
+<tspan x="470" dy="0">Make</tspan>
+<tspan x="470" dy="15">up</tspan>
+</text>
+<text class="c8" x="744" y="160" text-anchor="middle">
+<tspan x="744" dy="0">Shower</tspan>
+</text>
+<text class="c9" x="852" y="142.0" text-anchor="middle">
+<tspan x="852" dy="0">Tub</tspan>
+</text>
+<text class="c8" x="738" y="246.0" text-anchor="middle">
+<tspan x="738" dy="0">Wet room</tspan>
+</text>
+<text class="c9" x="738" y="308.0" text-anchor="middle">
+<tspan x="738" dy="0">Two basins</tspan>
+</text>
+<text class="c9" x="516" y="372" text-anchor="middle">
+<tspan x="516" dy="0">Storage</tspan>
+</text>
+<text class="c9" x="601.0" y="372" text-anchor="middle">
+<tspan x="601.0" dy="0">W</tspan>
+</text>
+<text class="c9" x="655.0" y="372" text-anchor="middle">
+<tspan x="655.0" dy="0">D</tspan>
+</text>
+<text class="c9" x="716" y="372" text-anchor="middle">
+<tspan x="716" dy="0">Fold</tspan>
+</text>
+<text class="c9" x="836" y="372" text-anchor="middle">
+<tspan x="836" dy="0">Dog wash</tspan>
+</text>
+<text class="c8" x="680" y="448.0" text-anchor="middle">
+<tspan x="680" dy="0">Laundry galley</tspan>
+</text>
+<text class="c9" x="682" y="504" text-anchor="middle">
+<tspan x="682" dy="0">Shallow cabinets</tspan>
+</text>
+<text class="c9" x="496" y="550" text-anchor="middle">
+<tspan x="496" dy="0">to stair</tspan>
+</text>
+<text class="c8" x="176" y="44" text-anchor="middle">
+<tspan x="176" dy="0">Covered deck</tspan>
+</text>
+<text class="c9" x="624" y="44" text-anchor="middle">
+<tspan x="624" dy="0">new rear wall</tspan>
+</text>
+<path class="c10" d="M26 72 L26 512">
+</path>
+<path class="c10" d="M22.5 75.5 L29.5 68.5">
+</path>
+<path class="c10" d="M22.5 515.5 L29.5 508.5">
+</path>
+<text class="c9" text-anchor="middle" transform="translate(20 292.0) rotate(-90)">18′4″</text>
+<path class="c10" d="M292 246 L292 464">
+</path>
+<path class="c10" d="M288.5 249.5 L295.5 242.5">
+</path>
+<path class="c10" d="M288.5 467.5 L295.5 460.5">
+</path>
+<text class="c9" text-anchor="middle" transform="translate(286 355.0) rotate(-90)">9′1″</text>
+<text class="c9" x="884" y="550" text-anchor="end">
+<tspan x="884" dy="0">Red dashes: the old rear wall. Green: the addition.</tspan>
+</text>
+<path class="c10" d="M916 84 L916 192">
+</path>
+<path class="c10" d="M912.5 87.5 L919.5 80.5">
+</path>
+<path class="c10" d="M912.5 195.5 L919.5 188.5">
+</path>
+<text class="c9" text-anchor="middle" transform="translate(934 138.0) rotate(-90)">4′6″</text>
+<path class="c10" d="M916 202 L916 328">
+</path>
+<path class="c10" d="M912.5 205.5 L919.5 198.5">
+</path>
+<path class="c10" d="M912.5 331.5 L919.5 324.5">
+</path>
+<text class="c9" text-anchor="middle" transform="translate(934 265.0) rotate(-90)">5′3″</text>
+<path class="c10" d="M916 398 L916 488">
+</path>
+<path class="c10" d="M912.5 401.5 L919.5 394.5">
+</path>
+<path class="c10" d="M912.5 491.5 L919.5 484.5">
+</path>
+<text class="c9" text-anchor="middle" transform="translate(934 443.0) rotate(-90)">3′9″</text>
+<path class="c10" d="M512 202 L512 280">
+</path>
+<path class="c10" d="M508.5 205.5 L515.5 198.5">
+</path>
+<path class="c10" d="M508.5 283.5 L515.5 276.5">
+</path>
+<text class="c9" text-anchor="middle" transform="translate(506 241.0) rotate(-90)">40″</text>
+</svg>

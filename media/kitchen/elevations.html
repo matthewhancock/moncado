@@ -27,7 +27,7 @@
 <div id="ke-plancontrols" class="viz-row">
  <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-access" checked><span class="form-check-label">Cabinet opening directions</span></label>
  <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-rack"><span class="form-check-label">Extend spice rack</span></label>
- <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-island" checked><span class="form-check-label">48″ × 72″ island</span></label>
+ <label class="form-check"><input type="checkbox" class="form-check-input" id="ke-island" checked><span class="form-check-label">51″ × 64″ island</span></label>
 </div>
 <div class="plate">
  <div id="ke-measure" class="measure text-small tabular-nums" aria-label="North counter widths from the west wall">
@@ -636,15 +636,15 @@
    for(const a of [77.5+fridge-3,77.5+fridge+3])line(a,169.7,a,171.9,'#8f6137',1.25)
    ctx.restore()
    if($('island').checked){
-     for(const cy of [74.5,98.5,122.5]){
-       oval(75,cy,8,8,'#65432b');oval(75,cy,7.6,7.6,'#a97455')
-       oval(75,cy,6.6,6.6,'#94654a')
-       line(68,cy-5,68,cy+5,'#653f26',1.4)
+     for(const cy of [77.5,98.5,119.5]){
+       oval(72,cy,8,8,'#65432b');oval(72,cy,7.6,7.6,'#a97455')
+       oval(72,cy,6.6,6.6,'#94654a')
+       line(65,cy-5,65,cy+5,'#653f26',1.4)
      }
-     ctx.save();ctx.beginPath();ctx.roundRect(79,H-134.5,48,72,3.7);ctx.clip()
-     stone(79,62.5,48,72)
+     ctx.save();ctx.beginPath();ctx.roundRect(76,H-130.5,51,64,3.7);ctx.clip()
+     stone(76,66.5,51,64)
      ctx.restore()
-     ctx.beginPath();ctx.roundRect(79,H-134.5,48,72,3.7)
+     ctx.beginPath();ctx.roundRect(76,H-130.5,51,64,3.7)
      ctx.strokeStyle='#394b3d';ctx.lineWidth=.46;ctx.stroke()
    }
    const wall='#484638'
@@ -685,7 +685,7 @@
    label(144,98.5,'Sinks',-Math.PI/2)
    label($('rack').checked?52:46,48,'Ovens',-Math.PI/2)
    if($('island').checked&&f<5){
-     label(103,44,'37½″');label(103,153,'37½″')
+     label(103,46,'41½″');label(103,151,'41½″')
      label(148,65,'42″')
    }
  }
@@ -713,7 +713,7 @@
    $('w').setAttribute('aria-pressed',String(!north&&!east&&!south&&!plan))
    if(plan){
      $('dims').replaceChildren(...['North ↑','48″ dining arch',(51-shift())+'″ cabinet offset','South pantry · '+(90+shift()-Number($('fridge').value))+'″'].map(t=>{const s=document.createElement('span');s.textContent=t;return s}))
-     $('detail').textContent=$('rack').checked?'Corner cutaway · Sliding ingredient trays behind spice rack · Rack and oven doors share opening space':$('island').checked?'Estimated island clearances · 37½″ north and south · 42″ east · 54″ west before stools':'Full-length east counter · Blind corner beside south pantry'
+     $('detail').textContent=$('rack').checked?'Corner cutaway · Sliding ingredient trays behind spice rack · Rack and oven doors share opening space':$('island').checked?'Estimated island clearances · 41½″ north and south · 42″ east · 51″ west before stools':'Full-length east counter · Blind corner beside south pantry'
      cv.setAttribute('aria-label','Plan looking down. The east counter runs continuously between the north wall and south wall. The galley arch separates it from the cooking counter. The south pantry meets the side of the sink run.')
      return
    }

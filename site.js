@@ -34,21 +34,26 @@ function drawingRow(d){
 }
 function loadRoom(){
   const id=location.hash.slice(1);
-  key=ids.includes(id)?id:'kitchen';
+  key=ids.includes(id)?id:ids[0];
   room=rooms[key];
   if(dialog.open)closeModal();
   document.title=room.name+' · Moncado';
   for(const a of $('rooms').children){
     if(a.hash==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
   }
+  const nav=$('rooms'), tab=nav.querySelector('[aria-current]');
+  nav.scrollLeft+=tab.getBoundingClientRect().left-nav.getBoundingClientRect().left-(nav.clientWidth-tab.offsetWidth)/2;
   $('palette').textContent=room.palette;
-  $('duration').textContent=room.duration;
-  $('interactive').innerHTML=room.tour?icon('cube')+'Explore in 3D':icon('plan')+'Floor plan';
+  $('walkthrough').hidden=!room.duration;
+  $('duration').textContent=room.duration||'';
+  $('interactive').innerHTML=room.tour?icon('cube')+'Explore in 3D':icon('plan')+(room.planLabel||'Floor plan');
   $('interactive').dataset.action=room.tour?'tour':'floor';
+  $('interactive').className='pill '+(room.duration?'glass':'light');
   strip.innerHTML=room.views.map((v,i)=>`<button class="thumb" data-idx="${i}"><img src="${src(v,true)}" alt="">${v.title}</button>`).join('');
-  $('about').innerHTML=`<div><div class="eyebrow">Design notes</div><h2>${room.heading}</h2><dl>${room.specs.map(([label,val])=>`<div><dt>${label}</dt><dd>${val}</dd></div>`).join('')}</dl></div><div><p>${room.text}</p><p>${room.detail}</p></div>`;
+  $('about').innerHTML=`<div><div class="eyebrow">Design notes</div><h2>${room.heading}</h2><dl>${room.specs.map(([label,val])=>`<div><dt>${label}</dt><dd>${val}</dd></div>`).join('')}</dl></div><div><p>${room.text}</p><p>${room.detail}</p>${room.note?`<p class="note">${room.note}</p>`:''}</div>`;
   $('model').innerHTML=tiles(room.model);
   $('drawings').innerHTML=room.plans.map(drawingRow).join('');
+  $('blend').hidden=room.blend===false;
   $('blend').href='media/'+key+'/'+key+'.blend';
   setView(0,false);
   window.scrollTo(0,0);
@@ -113,7 +118,7 @@ function showPlans(){
 function archive(){
   origin='';
   collection=allStudies;
-  show('archive','Design studies',`<div class="pad"><div class="filters"><button data-action="gallery">Current gallery</button><button aria-pressed="true" data-action="archive">Earlier options</button></div>${studies.map(s=>`<section class="study"><h3>${s.name}</h3><p>${s.note}</p><div class="footlinks">${s.tour?`<button data-movie="${s.id}">${icon('play')}Walkthrough</button><button data-tour="${s.id}">${icon('cube')}Explore in 3D</button>`:''}${(s.plans||[]).map(p=>`<button data-plan="${drawings.indexOf(p)}">${icon('plan')}${p[0]}</button>`).join('')}${link(s.id+'/'+s.id+'.blend','Blender model',true)}${s.id==='early'?link('corridor/corridor.blend','Corridor model',true):''}</div><div class="grid">${tiles(s.views,allStudies)}</div></section>`).join('')}</div>`);
+  show('archive','Design studies',`<div class="pad"><div class="filters"><button data-action="gallery">Current gallery</button><button aria-pressed="true" data-action="archive">Earlier options</button></div>${studies.map(s=>`<section class="study"><h3>${s.name}</h3><p>${s.note}</p><div class="footlinks">${s.tour?`<button data-movie="${s.id}">${icon('play')}Walkthrough</button><button data-tour="${s.id}">${icon('cube')}Explore in 3D</button>`:''}${(s.plans||[]).map(p=>`<button data-plan="${drawings.indexOf(p)}">${icon('plan')}${p[0]}</button>`).join('')}${s.blend===false?'':link(s.id+'/'+s.id+'.blend','Blender model',true)}${s.id==='early'?link('corridor/corridor.blend','Corridor model',true):''}</div><div class="grid">${tiles(s.views,allStudies)}</div></section>`).join('')}</div>`);
 }
 function photo(i){
   remember();
